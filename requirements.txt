@@ -1,0 +1,6 @@
+# Core API profiling and offline summary scripts (scripts/*.py) use ONLY the
+# Python 3.10+ standard library (json, os, pathlib, time, urllib, datetime)
+# and require ZERO third-party dependencies.
+#
+# Optional dependency for regenerating visual figures:
+matplotlib>=3.8

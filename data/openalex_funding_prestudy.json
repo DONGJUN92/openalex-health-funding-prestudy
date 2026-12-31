@@ -1,0 +1,5609 @@
+{
+  "timestamp_utc": "2026-12-30T07:06:39.077639+00:00",
+  "pillar1_scale": {
+    "awards_total": 15681127,
+    "awards_with_funded_outputs": 9453109,
+    "awards_with_primary_topic": 7077634,
+    "awards_with_any_topic": 7077634,
+    "awards_with_start_year": 7550088,
+    "awards_with_doi": 297838,
+    "awards_has_parent": 403642,
+    "awards_has_sub_awards": 73822,
+    "awards_research_scope_is_research": [
+      {
+        "key": "true",
+        "key_display_name": "true",
+        "count": 6711278
+      },
+      {
+        "key": "false",
+        "key_display_name": "false",
+        "count": 574736
+      }
+    ],
+    "awards_research_scope_basis": [
+      {
+        "key": "funder_default",
+        "key_display_name": "funder_default",
+        "count": 6085100
+      },
+      {
+        "key": "programme_rule",
+        "key_display_name": "programme_rule",
+        "count": 1197345
+      },
+      {
+        "key": "unknown",
+        "key_display_name": "unknown",
+        "count": 351129
+      },
+      {
+        "key": "sector_code",
+        "key_display_name": "sector_code",
+        "count": 3569
+      },
+      {
+        "key": "recipient_type",
+        "key_display_name": "recipient_type",
+        "count": 850
+      }
+    ],
+    "funders_total": 39586,
+    "funders_with_awards": 29958,
+    "funders_with_works": 38410,
+    "funders_with_country": 39407,
+    "works_total": 301809644,
+    "works_with_awards": 21501261,
+    "works_with_funders": 37253814,
+    "works_health_any_topic": 72205401,
+    "works_health_any_with_awards": 6184615,
+    "works_health_any_with_funders": 10626210,
+    "works_health_primary_topic": 53424439,
+    "works_health_primary_with_awards": 4057034,
+    "works_health_primary_with_funders": 7152777
+  },
+  "pillar2_amount_currency_provenance": {
+    "all_awards_amount_gt_0": 6268890,
+    "all_awards_amount_eq_0": 70575,
+    "all_awards_amount_usd_gt_0": 6149854,
+    "all_awards_currency_not_null": 6909518,
+    "all_awards_amount_gt_0_but_usd_null": 119036,
+    "all_awards_currency_not_null_but_amount_null": 561496,
+    "all_awards_currency_dist": [
+      {
+        "key": "USD",
+        "key_display_name": "US Dollar",
+        "count": 2567556
+      },
+      {
+        "key": "JPY",
+        "key_display_name": "Yen",
+        "count": 1158709
+      },
+      {
+        "key": "EUR",
+        "key_display_name": "Euro",
+        "count": 1041929
+      },
+      {
+        "key": "CAD",
+        "key_display_name": "Canadian Dollar",
+        "count": 634186
+      },
+      {
+        "key": "CNY",
+        "key_display_name": "Yuan Renminbi",
+        "count": 298389
+      },
+      {
+        "key": "GBP",
+        "key_display_name": "Pound Sterling",
+        "count": 277358
+      },
+      {
+        "key": "TWD",
+        "key_display_name": "New Taiwan Dollar",
+        "count": 189874
+      },
+      {
+        "key": "BRL",
+        "key_display_name": "Brazilian Real",
+        "count": 142990
+      },
+      {
+        "key": "CHF",
+        "key_display_name": "Swiss Franc",
+        "count": 94285
+      },
+      {
+        "key": "MXN",
+        "key_display_name": "Mexican Peso",
+        "count": 76154
+      },
+      {
+        "key": "SEK",
+        "key_display_name": "Swedish Krona",
+        "count": 72824
+      },
+      {
+        "key": "AUD",
+        "key_display_name": "Australian Dollar",
+        "count": 70472
+      },
+      {
+        "key": "PLN",
+        "key_display_name": "Zloty",
+        "count": 46342
+      },
+      {
+        "key": "NOK",
+        "key_display_name": "Norwegian Krone",
+        "count": 44713
+      },
+      {
+        "key": "CLP",
+        "key_display_name": "Chilean Peso",
+        "count": 44477
+      },
+      {
+        "key": "CZK",
+        "key_display_name": "Czech Koruna",
+        "count": 44079
+      },
+      {
+        "key": "HKD",
+        "key_display_name": "Hong Kong Dollar",
+        "count": 28621
+      },
+      {
+        "key": "DKK",
+        "key_display_name": "Danish Krone",
+        "count": 26125
+      },
+      {
+        "key": "ARS",
+        "key_display_name": "Argentine Peso",
+        "count": 19264
+      },
+      {
+        "key": "ILS",
+        "key_display_name": "New Israeli Sheqel",
+        "count": 15727
+      },
+      {
+        "key": "NZD",
+        "key_display_name": "New Zealand Dollar",
+        "count": 6171
+      },
+      {
+        "key": "PHP",
+        "key_display_name": "Philippine Peso",
+        "count": 3142
+      },
+      {
+        "key": "COP",
+        "key_display_name": "Colombian Peso",
+        "count": 2868
+      },
+      {
+        "key": "UYU",
+        "key_display_name": "Peso Uruguayo",
+        "count": 1987
+      },
+      {
+        "key": "INR",
+        "key_display_name": "Indian Rupee",
+        "count": 538
+      }
+    ],
+    "all_awards_usd_basis": [
+      {
+        "key": "daily_rate",
+        "key_display_name": "daily_rate",
+        "count": 3080819
+      },
+      {
+        "key": "usd_native",
+        "key_display_name": "usd_native",
+        "count": 2183977
+      },
+      {
+        "key": "annual_average",
+        "key_display_name": "annual_average",
+        "count": 964039
+      }
+    ],
+    "health_awards_total": 2153000,
+    "health_awards_amount_gt_0": 1674532,
+    "health_awards_amount_eq_0": 12646,
+    "health_awards_amount_usd_gt_0": 1654812,
+    "health_awards_currency_not_null": 1985793,
+    "health_awards_amount_gt_0_but_usd_null": 19720,
+    "health_awards_currency_dist": [
+      {
+        "key": "USD",
+        "key_display_name": "US Dollar",
+        "count": 999464
+      },
+      {
+        "key": "JPY",
+        "key_display_name": "Yen",
+        "count": 393953
+      },
+      {
+        "key": "CAD",
+        "key_display_name": "Canadian Dollar",
+        "count": 129862
+      },
+      {
+        "key": "EUR",
+        "key_display_name": "Euro",
+        "count": 128339
+      },
+      {
+        "key": "GBP",
+        "key_display_name": "Pound Sterling",
+        "count": 77465
+      },
+      {
+        "key": "CNY",
+        "key_display_name": "Yuan Renminbi",
+        "count": 53797
+      },
+      {
+        "key": "TWD",
+        "key_display_name": "New Taiwan Dollar",
+        "count": 45627
+      },
+      {
+        "key": "BRL",
+        "key_display_name": "Brazilian Real",
+        "count": 38200
+      },
+      {
+        "key": "AUD",
+        "key_display_name": "Australian Dollar",
+        "count": 29653
+      },
+      {
+        "key": "CHF",
+        "key_display_name": "Swiss Franc",
+        "count": 17967
+      },
+      {
+        "key": "SEK",
+        "key_display_name": "Swedish Krona",
+        "count": 15484
+      },
+      {
+        "key": "PLN",
+        "key_display_name": "Zloty",
+        "count": 9295
+      },
+      {
+        "key": "DKK",
+        "key_display_name": "Danish Krone",
+        "count": 9073
+      },
+      {
+        "key": "HKD",
+        "key_display_name": "Hong Kong Dollar",
+        "count": 8167
+      },
+      {
+        "key": "CLP",
+        "key_display_name": "Chilean Peso",
+        "count": 7487
+      },
+      {
+        "key": "NOK",
+        "key_display_name": "Norwegian Krone",
+        "count": 6669
+      },
+      {
+        "key": "CZK",
+        "key_display_name": "Czech Koruna",
+        "count": 5069
+      },
+      {
+        "key": "ARS",
+        "key_display_name": "Argentine Peso",
+        "count": 3447
+      },
+      {
+        "key": "ILS",
+        "key_display_name": "New Israeli Sheqel",
+        "count": 2528
+      },
+      {
+        "key": "NZD",
+        "key_display_name": "New Zealand Dollar",
+        "count": 2361
+      }
+    ],
+    "health_awards_usd_basis": [
+      {
+        "key": "usd_native",
+        "key_display_name": "usd_native",
+        "count": 742123
+      },
+      {
+        "key": "daily_rate",
+        "key_display_name": "daily_rate",
+        "count": 703301
+      },
+      {
+        "key": "annual_average",
+        "key_display_name": "annual_average",
+        "count": 223236
+      }
+    ],
+    "health_awards_funded_outputs_gt_0": 710689,
+    "health_awards_has_parent": 235802,
+    "health_awards_has_sub_awards": 44558,
+    "health_awards_research_scope": [
+      {
+        "key": "true",
+        "key_display_name": "true",
+        "count": 1872583
+      },
+      {
+        "key": "false",
+        "key_display_name": "false",
+        "count": 111656
+      }
+    ],
+    "provenance_all": [
+      {
+        "key": "crossref_work_funders",
+        "key_display_name": "crossref_work_funders",
+        "count": 6701084
+      },
+      {
+        "key": "kaken",
+        "key_display_name": "kaken",
+        "count": 1120252
+      },
+      {
+        "key": "nih_exporter",
+        "key_display_name": "nih_exporter",
+        "count": 984597
+      },
+      {
+        "key": "europepmc_work_funders",
+        "key_display_name": "europepmc_work_funders",
+        "count": 880499
+      },
+      {
+        "key": "nsf_award_search",
+        "key_display_name": "nsf_award_search",
+        "count": 651422
+      },
+      {
+        "key": "nserc_open_data",
+        "key_display_name": "nserc_open_data",
+        "count": 366028
+      },
+      {
+        "key": "erasmus_plus",
+        "key_display_name": "erasmus_plus",
+        "count": 326752
+      },
+      {
+        "key": "crossref_work.grants",
+        "key_display_name": "crossref_work.grants",
+        "count": 271875
+      },
+      {
+        "key": "nsfc_kd",
+        "key_display_name": "nsfc_kd",
+        "count": 230869
+      },
+      {
+        "key": "usaspending",
+        "key_display_name": "usaspending",
+        "count": 204212
+      },
+      {
+        "key": "foerderkatalog",
+        "key_display_name": "foerderkatalog",
+        "count": 202789
+      },
+      {
+        "key": "gepris",
+        "key_display_name": "gepris",
+        "count": 144460
+      },
+      {
+        "key": "grb_most_projects",
+        "key_display_name": "grb_most_projects",
+        "count": 132606
+      },
+      {
+        "key": "gateway_to_research",
+        "key_display_name": "gateway_to_research",
+        "count": 131215
+      },
+      {
+        "key": "usaspending_subaward",
+        "key_display_name": "usaspending_subaward",
+        "count": 123327
+      },
+      {
+        "key": "rfbr",
+        "key_display_name": "rfbr",
+        "count": 122623
+      },
+      {
+        "key": "sshrc_opendata",
+        "key_display_name": "sshrc_opendata",
+        "count": 114403
+      },
+      {
+        "key": "fapesp_bv",
+        "key_display_name": "fapesp_bv",
+        "count": 113351
+      },
+      {
+        "key": "usaspending_usda",
+        "key_display_name": "usaspending_usda",
+        "count": 112257
+      },
+      {
+        "key": "fct",
+        "key_display_name": "fct",
+        "count": 104093
+      },
+      {
+        "key": "snsf",
+        "key_display_name": "snsf",
+        "count": 89768
+      },
+      {
+        "key": "conahcyt_snii_ckan",
+        "key_display_name": "conahcyt_snii_ckan",
+        "count": 84067
+      },
+      {
+        "key": "cihr_opendata",
+        "key_display_name": "cihr_opendata",
+        "count": 82369
+      },
+      {
+        "key": "crossref_work",
+        "key_display_name": "crossref_work",
+        "count": 74366
+      },
+      {
+        "key": "neh_open_data",
+        "key_display_name": "neh_open_data",
+        "count": 70709
+      },
+      {
+        "key": "cordis",
+        "key_display_name": "cordis",
+        "count": 66380
+      },
+      {
+        "key": "aei_finder",
+        "key_display_name": "aei_finder",
+        "count": 58523
+      },
+      {
+        "key": "grb_nstc_projects",
+        "key_display_name": "grb_nstc_projects",
+        "count": 57272
+      },
+      {
+        "key": "datacite_work_funders",
+        "key_display_name": "datacite_work_funders",
+        "count": 48564
+      },
+      {
+        "key": "usaspending_epa",
+        "key_display_name": "usaspending_epa",
+        "count": 47829
+      },
+      {
+        "key": "cpsf",
+        "key_display_name": "cpsf",
+        "count": 46792
+      },
+      {
+        "key": "anid_github",
+        "key_display_name": "anid_github",
+        "count": 46740
+      },
+      {
+        "key": "europepmc_grants",
+        "key_display_name": "europepmc_grants",
+        "count": 45418
+      },
+      {
+        "key": "research_council_norway_project_bank",
+        "key_display_name": "research_council_norway_project_bank",
+        "count": 44320
+      },
+      {
+        "key": "innovate_uk",
+        "key_display_name": "innovate_uk",
+        "count": 44005
+      }
+    ],
+    "provenance_all_with_amount": [
+      {
+        "key": "kaken",
+        "key_display_name": "kaken",
+        "count": 1116460
+      },
+      {
+        "key": "nsf_award_search",
+        "key_display_name": "nsf_award_search",
+        "count": 648744
+      },
+      {
+        "key": "nih_exporter",
+        "key_display_name": "nih_exporter",
+        "count": 612965
+      },
+      {
+        "key": "nserc_open_data",
+        "key_display_name": "nserc_open_data",
+        "count": 366027
+      },
+      {
+        "key": "erasmus_plus",
+        "key_display_name": "erasmus_plus",
+        "count": 303679
+      },
+      {
+        "key": "nsfc_kd",
+        "key_display_name": "nsfc_kd",
+        "count": 230869
+      },
+      {
+        "key": "foerderkatalog",
+        "key_display_name": "foerderkatalog",
+        "count": 202296
+      },
+      {
+        "key": "usaspending",
+        "key_display_name": "usaspending",
+        "count": 194665
+      },
+      {
+        "key": "grb_most_projects",
+        "key_display_name": "grb_most_projects",
+        "count": 132603
+      },
+      {
+        "key": "usaspending_subaward",
+        "key_display_name": "usaspending_subaward",
+        "count": 122750
+      },
+      {
+        "key": "sshrc_opendata",
+        "key_display_name": "sshrc_opendata",
+        "count": 114403
+      },
+      {
+        "key": "usaspending_usda",
+        "key_display_name": "usaspending_usda",
+        "count": 109424
+      },
+      {
+        "key": "snsf",
+        "key_display_name": "snsf",
+        "count": 89767
+      },
+      {
+        "key": "gateway_to_research",
+        "key_display_name": "gateway_to_research",
+        "count": 86775
+      },
+      {
+        "key": "cihr_opendata",
+        "key_display_name": "cihr_opendata",
+        "count": 82369
+      },
+      {
+        "key": "conahcyt_snii_ckan",
+        "key_display_name": "conahcyt_snii_ckan",
+        "count": 76154
+      },
+      {
+        "key": "neh_open_data",
+        "key_display_name": "neh_open_data",
+        "count": 70460
+      },
+      {
+        "key": "cordis",
+        "key_display_name": "cordis",
+        "count": 66379
+      },
+      {
+        "key": "aei_finder",
+        "key_display_name": "aei_finder",
+        "count": 58523
+      },
+      {
+        "key": "grb_nstc_projects",
+        "key_display_name": "grb_nstc_projects",
+        "count": 57271
+      },
+      {
+        "key": "fct",
+        "key_display_name": "fct",
+        "count": 46899
+      },
+      {
+        "key": "crossref_work",
+        "key_display_name": "crossref_work",
+        "count": 46667
+      },
+      {
+        "key": "cpsf",
+        "key_display_name": "cpsf",
+        "count": 46195
+      },
+      {
+        "key": "anid_github",
+        "key_display_name": "anid_github",
+        "count": 44511
+      },
+      {
+        "key": "research_council_norway_project_bank",
+        "key_display_name": "research_council_norway_project_bank",
+        "count": 44233
+      },
+      {
+        "key": "usaspending_epa",
+        "key_display_name": "usaspending_epa",
+        "count": 43863
+      },
+      {
+        "key": "innovate_uk",
+        "key_display_name": "innovate_uk",
+        "count": 42447
+      },
+      {
+        "key": "foerderkatalog_bmwe",
+        "key_display_name": "foerderkatalog_bmwe",
+        "count": 41588
+      },
+      {
+        "key": "gates_foundation",
+        "key_display_name": "gates_foundation",
+        "count": 41389
+      },
+      {
+        "key": "anr_opendata",
+        "key_display_name": "anr_opendata",
+        "count": 34394
+      },
+      {
+        "key": "arc",
+        "key_display_name": "arc",
+        "count": 34333
+      },
+      {
+        "key": "rwjf_grants_explorer",
+        "key_display_name": "rwjf_grants_explorer",
+        "count": 31731
+      },
+      {
+        "key": "usaspending_cdc",
+        "key_display_name": "usaspending_cdc",
+        "count": 27598
+      },
+      {
+        "key": "nhmrc",
+        "key_display_name": "nhmrc",
+        "count": 27249
+      },
+      {
+        "key": "capes_dri",
+        "key_display_name": "capes_dri",
+        "count": 27079
+      }
+    ],
+    "provenance_health": [
+      {
+        "key": "nih_exporter",
+        "key_display_name": "nih_exporter",
+        "count": 678281
+      },
+      {
+        "key": "kaken",
+        "key_display_name": "kaken",
+        "count": 365814
+      },
+      {
+        "key": "usaspending_subaward",
+        "key_display_name": "usaspending_subaward",
+        "count": 77235
+      },
+      {
+        "key": "cihr_opendata",
+        "key_display_name": "cihr_opendata",
+        "count": 61089
+      },
+      {
+        "key": "nsfc_kd",
+        "key_display_name": "nsfc_kd",
+        "count": 45441
+      },
+      {
+        "key": "nserc_open_data",
+        "key_display_name": "nserc_open_data",
+        "count": 37349
+      },
+      {
+        "key": "fapesp_bv",
+        "key_display_name": "fapesp_bv",
+        "count": 32595
+      },
+      {
+        "key": "nsf_award_search",
+        "key_display_name": "nsf_award_search",
+        "count": 31896
+      },
+      {
+        "key": "europepmc_grants",
+        "key_display_name": "europepmc_grants",
+        "count": 31664
+      },
+      {
+        "key": "grb_most_projects",
+        "key_display_name": "grb_most_projects",
+        "count": 30583
+      },
+      {
+        "key": "foerderkatalog",
+        "key_display_name": "foerderkatalog",
+        "count": 27497
+      },
+      {
+        "key": "gepris",
+        "key_display_name": "gepris",
+        "count": 26057
+      },
+      {
+        "key": "usaspending",
+        "key_display_name": "usaspending",
+        "count": 24071
+      },
+      {
+        "key": "usaspending_usda",
+        "key_display_name": "usaspending_usda",
+        "count": 23864
+      },
+      {
+        "key": "hrsa_data_warehouse",
+        "key_display_name": "hrsa_data_warehouse",
+        "count": 23813
+      },
+      {
+        "key": "gateway_to_research",
+        "key_display_name": "gateway_to_research",
+        "count": 23651
+      },
+      {
+        "key": "rwjf_grants_explorer",
+        "key_display_name": "rwjf_grants_explorer",
+        "count": 22642
+      },
+      {
+        "key": "crossref_work",
+        "key_display_name": "crossref_work",
+        "count": 22630
+      },
+      {
+        "key": "usaspending_cdc",
+        "key_display_name": "usaspending_cdc",
+        "count": 21242
+      },
+      {
+        "key": "nhmrc",
+        "key_display_name": "nhmrc",
+        "count": 20891
+      },
+      {
+        "key": "dimensions_cdmrp",
+        "key_display_name": "dimensions_cdmrp",
+        "count": 19152
+      },
+      {
+        "key": "snsf",
+        "key_display_name": "snsf",
+        "count": 17263
+      },
+      {
+        "key": "fct",
+        "key_display_name": "fct",
+        "count": 16547
+      },
+      {
+        "key": "mhlw_grants_niph",
+        "key_display_name": "mhlw_grants_niph",
+        "count": 16384
+      },
+      {
+        "key": "grb_nstc_projects",
+        "key_display_name": "grb_nstc_projects",
+        "count": 15044
+      },
+      {
+        "key": "gates_foundation",
+        "key_display_name": "gates_foundation",
+        "count": 14870
+      },
+      {
+        "key": "wellcome_trust",
+        "key_display_name": "wellcome_trust",
+        "count": 13344
+      },
+      {
+        "key": "zonmw_projects_jsonapi",
+        "key_display_name": "zonmw_projects_jsonapi",
+        "count": 12902
+      },
+      {
+        "key": "erasmus_plus",
+        "key_display_name": "erasmus_plus",
+        "count": 12824
+      },
+      {
+        "key": "sshrc_opendata",
+        "key_display_name": "sshrc_opendata",
+        "count": 11800
+      },
+      {
+        "key": "cordis",
+        "key_display_name": "cordis",
+        "count": 11044
+      },
+      {
+        "key": "hhs_taggs",
+        "key_display_name": "hhs_taggs",
+        "count": 9531
+      },
+      {
+        "key": "aei_finder",
+        "key_display_name": "aei_finder",
+        "count": 9300
+      },
+      {
+        "key": "amed_amedfind",
+        "key_display_name": "amed_amedfind",
+        "count": 8860
+      },
+      {
+        "key": "aha_report_builder",
+        "key_display_name": "aha_report_builder",
+        "count": 8634
+      }
+    ],
+    "provenance_health_with_amount": [
+      {
+        "key": "nih_exporter",
+        "key_display_name": "nih_exporter",
+        "count": 428340
+      },
+      {
+        "key": "kaken",
+        "key_display_name": "kaken",
+        "count": 364915
+      },
+      {
+        "key": "usaspending_subaward",
+        "key_display_name": "usaspending_subaward",
+        "count": 76838
+      },
+      {
+        "key": "cihr_opendata",
+        "key_display_name": "cihr_opendata",
+        "count": 61089
+      },
+      {
+        "key": "nsfc_kd",
+        "key_display_name": "nsfc_kd",
+        "count": 45441
+      },
+      {
+        "key": "nserc_open_data",
+        "key_display_name": "nserc_open_data",
+        "count": 37349
+      },
+      {
+        "key": "nsf_award_search",
+        "key_display_name": "nsf_award_search",
+        "count": 31791
+      },
+      {
+        "key": "grb_most_projects",
+        "key_display_name": "grb_most_projects",
+        "count": 30583
+      },
+      {
+        "key": "foerderkatalog",
+        "key_display_name": "foerderkatalog",
+        "count": 27439
+      },
+      {
+        "key": "usaspending",
+        "key_display_name": "usaspending",
+        "count": 23429
+      },
+      {
+        "key": "usaspending_usda",
+        "key_display_name": "usaspending_usda",
+        "count": 23140
+      },
+      {
+        "key": "rwjf_grants_explorer",
+        "key_display_name": "rwjf_grants_explorer",
+        "count": 22642
+      },
+      {
+        "key": "hrsa_data_warehouse",
+        "key_display_name": "hrsa_data_warehouse",
+        "count": 20024
+      },
+      {
+        "key": "nhmrc",
+        "key_display_name": "nhmrc",
+        "count": 19955
+      },
+      {
+        "key": "usaspending_cdc",
+        "key_display_name": "usaspending_cdc",
+        "count": 19580
+      },
+      {
+        "key": "dimensions_cdmrp",
+        "key_display_name": "dimensions_cdmrp",
+        "count": 19116
+      },
+      {
+        "key": "europepmc_grants",
+        "key_display_name": "europepmc_grants",
+        "count": 18107
+      },
+      {
+        "key": "crossref_work",
+        "key_display_name": "crossref_work",
+        "count": 17701
+      },
+      {
+        "key": "snsf",
+        "key_display_name": "snsf",
+        "count": 17263
+      },
+      {
+        "key": "gateway_to_research",
+        "key_display_name": "gateway_to_research",
+        "count": 16659
+      },
+      {
+        "key": "mhlw_grants_niph",
+        "key_display_name": "mhlw_grants_niph",
+        "count": 16264
+      },
+      {
+        "key": "grb_nstc_projects",
+        "key_display_name": "grb_nstc_projects",
+        "count": 15044
+      },
+      {
+        "key": "gates_foundation",
+        "key_display_name": "gates_foundation",
+        "count": 14870
+      },
+      {
+        "key": "erasmus_plus",
+        "key_display_name": "erasmus_plus",
+        "count": 12779
+      },
+      {
+        "key": "sshrc_opendata",
+        "key_display_name": "sshrc_opendata",
+        "count": 11800
+      },
+      {
+        "key": "wellcome_trust",
+        "key_display_name": "wellcome_trust",
+        "count": 11753
+      },
+      {
+        "key": "cordis",
+        "key_display_name": "cordis",
+        "count": 11043
+      },
+      {
+        "key": "aei_finder",
+        "key_display_name": "aei_finder",
+        "count": 9300
+      },
+      {
+        "key": "aha_report_builder",
+        "key_display_name": "aha_report_builder",
+        "count": 8625
+      },
+      {
+        "key": "amed_amedfind",
+        "key_display_name": "amed_amedfind",
+        "count": 8194
+      },
+      {
+        "key": "portal_fis_isciii",
+        "key_display_name": "portal_fis_isciii",
+        "count": 7924
+      },
+      {
+        "key": "nihr",
+        "key_display_name": "nihr",
+        "count": 7694
+      },
+      {
+        "key": "anr_opendata",
+        "key_display_name": "anr_opendata",
+        "count": 7512
+      },
+      {
+        "key": "anid_github",
+        "key_display_name": "anid_github",
+        "count": 7492
+      },
+      {
+        "key": "innovate_uk",
+        "key_display_name": "innovate_uk",
+        "count": 7442
+      }
+    ]
+  },
+  "pillar3_health_boundary": {
+    "awards_topics_domain_4": 2153000,
+    "awards_primary_domain_4": 1384618,
+    "awards_boundary_domain4_primary_not4": 768382,
+    "awards_sdg3_total": 2252254,
+    "awards_sdg3_not_domain4": 459477,
+    "awards_domain4_or_sdg3_est": 2612477,
+    "awards_biomed_life_fields_not_domain4": 947585,
+    "awards_biomed_life_fields_primary_not_domain4": 710077,
+    "boundary_by_primary_domain": [
+      {
+        "key": "https://openalex.org/domains/1",
+        "key_display_name": "Life Sciences",
+        "count": 476240
+      },
+      {
+        "key": "https://openalex.org/domains/2",
+        "key_display_name": "Social Sciences",
+        "count": 173898
+      },
+      {
+        "key": "https://openalex.org/domains/3",
+        "key_display_name": "Physical Sciences",
+        "count": 118244
+      }
+    ],
+    "boundary_by_primary_field": [
+      {
+        "key": "https://openalex.org/fields/13",
+        "key_display_name": "Biochemistry, Genetics and Molecular Biology",
+        "count": 251472
+      },
+      {
+        "key": "https://openalex.org/fields/28",
+        "key_display_name": "Neuroscience",
+        "count": 94227
+      },
+      {
+        "key": "https://openalex.org/fields/24",
+        "key_display_name": "Immunology and Microbiology",
+        "count": 84619
+      },
+      {
+        "key": "https://openalex.org/fields/33",
+        "key_display_name": "Social Sciences",
+        "count": 83905
+      },
+      {
+        "key": "https://openalex.org/fields/32",
+        "key_display_name": "Psychology",
+        "count": 45672
+      },
+      {
+        "key": "https://openalex.org/fields/22",
+        "key_display_name": "Engineering",
+        "count": 43733
+      },
+      {
+        "key": "https://openalex.org/fields/11",
+        "key_display_name": "Agricultural and Biological Sciences",
+        "count": 29298
+      },
+      {
+        "key": "https://openalex.org/fields/23",
+        "key_display_name": "Environmental Science",
+        "count": 18139
+      },
+      {
+        "key": "https://openalex.org/fields/17",
+        "key_display_name": "Computer Science",
+        "count": 17596
+      },
+      {
+        "key": "https://openalex.org/fields/20",
+        "key_display_name": "Economics, Econometrics and Finance",
+        "count": 17317
+      },
+      {
+        "key": "https://openalex.org/fields/30",
+        "key_display_name": "Pharmacology, Toxicology and Pharmaceutics",
+        "count": 16624
+      },
+      {
+        "key": "https://openalex.org/fields/14",
+        "key_display_name": "Business, Management and Accounting",
+        "count": 15842
+      },
+      {
+        "key": "https://openalex.org/fields/16",
+        "key_display_name": "Chemistry",
+        "count": 11845
+      },
+      {
+        "key": "https://openalex.org/fields/25",
+        "key_display_name": "Materials Science",
+        "count": 9390
+      },
+      {
+        "key": "https://openalex.org/fields/31",
+        "key_display_name": "Physics and Astronomy",
+        "count": 9223
+      },
+      {
+        "key": "https://openalex.org/fields/12",
+        "key_display_name": "Arts and Humanities",
+        "count": 8249
+      },
+      {
+        "key": "https://openalex.org/fields/26",
+        "key_display_name": "Mathematics",
+        "count": 6016
+      },
+      {
+        "key": "https://openalex.org/fields/18",
+        "key_display_name": "Decision Sciences",
+        "count": 2913
+      },
+      {
+        "key": "https://openalex.org/fields/15",
+        "key_display_name": "Chemical Engineering",
+        "count": 1094
+      },
+      {
+        "key": "https://openalex.org/fields/19",
+        "key_display_name": "Earth and Planetary Sciences",
+        "count": 1012
+      },
+      {
+        "key": "https://openalex.org/fields/21",
+        "key_display_name": "Energy",
+        "count": 196
+      }
+    ],
+    "boundary_by_primary_topic_top25": [
+      {
+        "key": "https://openalex.org/T10112",
+        "key_display_name": "HIV Research and Treatment",
+        "count": 18998
+      },
+      {
+        "key": "https://openalex.org/T10086",
+        "key_display_name": "Alzheimer's disease research and treatments",
+        "count": 14582
+      },
+      {
+        "key": "https://openalex.org/T10391",
+        "key_display_name": "Healthcare Policy and Management",
+        "count": 11849
+      },
+      {
+        "key": "https://openalex.org/T14185",
+        "key_display_name": "Research, Science, and Academia",
+        "count": 10577
+      },
+      {
+        "key": "https://openalex.org/T10031",
+        "key_display_name": "T-cell and B-cell Immunology",
+        "count": 9350
+      },
+      {
+        "key": "https://openalex.org/T10254",
+        "key_display_name": "Innovations in Medical Education",
+        "count": 8906
+      },
+      {
+        "key": "https://openalex.org/T10441",
+        "key_display_name": "Muscle Physiology and Disorders",
+        "count": 8850
+      },
+      {
+        "key": "https://openalex.org/T10066",
+        "key_display_name": "Gut microbiota and health",
+        "count": 7697
+      },
+      {
+        "key": "https://openalex.org/T10543",
+        "key_display_name": "Prostate Cancer Treatment and Research",
+        "count": 7461
+      },
+      {
+        "key": "https://openalex.org/T10580",
+        "key_display_name": "Immunotherapy and Immune Responses",
+        "count": 7003
+      },
+      {
+        "key": "https://openalex.org/T10059",
+        "key_display_name": "Bone Tissue Engineering Materials",
+        "count": 6131
+      },
+      {
+        "key": "https://openalex.org/T10123",
+        "key_display_name": "DNA Repair Mechanisms",
+        "count": 6088
+      },
+      {
+        "key": "https://openalex.org/T11219",
+        "key_display_name": "Bone Metabolism and Diseases",
+        "count": 5886
+      },
+      {
+        "key": "https://openalex.org/T10334",
+        "key_display_name": "Hearing, Cochlea, Tinnitus, Genetics",
+        "count": 5647
+      },
+      {
+        "key": "https://openalex.org/T13944",
+        "key_display_name": "Psychiatric care and mental health services",
+        "count": 5583
+      },
+      {
+        "key": "https://openalex.org/T10833",
+        "key_display_name": "Vaccine Coverage and Hesitancy",
+        "count": 5580
+      },
+      {
+        "key": "https://openalex.org/T10056",
+        "key_display_name": "Neurotransmitter Receptor Influence on Behavior",
+        "count": 5531
+      },
+      {
+        "key": "https://openalex.org/T10493",
+        "key_display_name": "Ion channel regulation and function",
+        "count": 5409
+      },
+      {
+        "key": "https://openalex.org/T10348",
+        "key_display_name": "Indigenous Health, Education, and Rights",
+        "count": 5407
+      },
+      {
+        "key": "https://openalex.org/T10747",
+        "key_display_name": "Disaster Management and Resilience",
+        "count": 5198
+      },
+      {
+        "key": "https://openalex.org/T10613",
+        "key_display_name": "Virus-based gene therapy research",
+        "count": 5098
+      },
+      {
+        "key": "https://openalex.org/T10422",
+        "key_display_name": "Angiogenesis and VEGF in Cancer",
+        "count": 4887
+      },
+      {
+        "key": "https://openalex.org/T10489",
+        "key_display_name": "Regulation of Appetite and Obesity",
+        "count": 4856
+      },
+      {
+        "key": "https://openalex.org/T10379",
+        "key_display_name": "Cellular Mechanics and Interactions",
+        "count": 4832
+      },
+      {
+        "key": "https://openalex.org/T10505",
+        "key_display_name": "Pluripotent Stem Cells Research",
+        "count": 4696
+      }
+    ],
+    "boundary_with_amount_gt_0": 602011,
+    "core_health_by_primary_field": [
+      {
+        "key": "https://openalex.org/fields/27",
+        "key_display_name": "Medicine",
+        "count": 1224151
+      },
+      {
+        "key": "https://openalex.org/fields/36",
+        "key_display_name": "Health Professions",
+        "count": 77795
+      },
+      {
+        "key": "https://openalex.org/fields/29",
+        "key_display_name": "Nursing",
+        "count": 38506
+      },
+      {
+        "key": "https://openalex.org/fields/35",
+        "key_display_name": "Dentistry",
+        "count": 36188
+      },
+      {
+        "key": "https://openalex.org/fields/34",
+        "key_display_name": "Veterinary",
+        "count": 7978
+      }
+    ],
+    "core_health_by_primary_subfield_top25": [
+      {
+        "key": "https://openalex.org/subfields/2739",
+        "key_display_name": "Public Health, Environmental and Occupational Health",
+        "count": 192915
+      },
+      {
+        "key": "https://openalex.org/subfields/2730",
+        "key_display_name": "Oncology",
+        "count": 102516
+      },
+      {
+        "key": "https://openalex.org/subfields/2725",
+        "key_display_name": "Infectious Diseases",
+        "count": 87799
+      },
+      {
+        "key": "https://openalex.org/subfields/2728",
+        "key_display_name": "Clinical Neurology",
+        "count": 67208
+      },
+      {
+        "key": "https://openalex.org/subfields/2705",
+        "key_display_name": "Cardiology and Cardiovascular Medicine",
+        "count": 66103
+      },
+      {
+        "key": "https://openalex.org/subfields/2713",
+        "key_display_name": "Epidemiology",
+        "count": 65013
+      },
+      {
+        "key": "https://openalex.org/subfields/2746",
+        "key_display_name": "Surgery",
+        "count": 51197
+      },
+      {
+        "key": "https://openalex.org/subfields/2741",
+        "key_display_name": "Radiology, Nuclear Medicine and Imaging",
+        "count": 47288
+      },
+      {
+        "key": "https://openalex.org/subfields/2740",
+        "key_display_name": "Pulmonary and Respiratory Medicine",
+        "count": 46681
+      },
+      {
+        "key": "https://openalex.org/subfields/2712",
+        "key_display_name": "Endocrinology, Diabetes and Metabolism",
+        "count": 45717
+      },
+      {
+        "key": "https://openalex.org/subfields/2720",
+        "key_display_name": "Hematology",
+        "count": 44614
+      },
+      {
+        "key": "https://openalex.org/subfields/2737",
+        "key_display_name": "Physiology (medical)",
+        "count": 40082
+      },
+      {
+        "key": "https://openalex.org/subfields/2738",
+        "key_display_name": "Psychiatry and Mental health",
+        "count": 39599
+      },
+      {
+        "key": "https://openalex.org/subfields/3600",
+        "key_display_name": "General Health Professions",
+        "count": 33434
+      },
+      {
+        "key": "https://openalex.org/subfields/2735",
+        "key_display_name": "Pediatrics, Perinatology and Child Health",
+        "count": 30859
+      },
+      {
+        "key": "https://openalex.org/subfields/2916",
+        "key_display_name": "Nutrition and Dietetics",
+        "count": 27703
+      },
+      {
+        "key": "https://openalex.org/subfields/2731",
+        "key_display_name": "Ophthalmology",
+        "count": 27380
+      },
+      {
+        "key": "https://openalex.org/subfields/2745",
+        "key_display_name": "Rheumatology",
+        "count": 23016
+      },
+      {
+        "key": "https://openalex.org/subfields/2743",
+        "key_display_name": "Reproductive Medicine",
+        "count": 21606
+      },
+      {
+        "key": "https://openalex.org/subfields/2721",
+        "key_display_name": "Hepatology",
+        "count": 20624
+      },
+      {
+        "key": "https://openalex.org/subfields/2727",
+        "key_display_name": "Nephrology",
+        "count": 18731
+      },
+      {
+        "key": "https://openalex.org/subfields/2715",
+        "key_display_name": "Gastroenterology",
+        "count": 16164
+      },
+      {
+        "key": "https://openalex.org/subfields/2732",
+        "key_display_name": "Orthopedics and Sports Medicine",
+        "count": 14528
+      },
+      {
+        "key": "https://openalex.org/subfields/2736",
+        "key_display_name": "Pharmacology (medical)",
+        "count": 14411
+      },
+      {
+        "key": "https://openalex.org/subfields/3500",
+        "key_display_name": "General Dentistry",
+        "count": 13801
+      }
+    ],
+    "boundary_concrete_samples": {
+      "computer_science_ai": [
+        {
+          "id": "https://openalex.org/G6697947707",
+          "display_name": "The Human Body Atlas: High-Resolution, Functional Mapping of Voxel, Vector, and Meta Datasets",
+          "funder_award_id": "OT2OD026671",
+          "funder_id": "https://openalex.org/F4320332161",
+          "funder_name": "National Institutes of Health",
+          "funder_ror": "https://ror.org/01cwqze88",
+          "provenance": "nih_exporter",
+          "amount": 3479496.0,
+          "currency": "USD",
+          "amount_usd": 3479496.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 2018,
+          "end_year": 2022,
+          "funding_type": "grant",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 784,
+          "sub_awards_count": 3,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T10799",
+            "name": "Data Visualization and Analytics",
+            "score": 0.8042,
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T11710",
+              "name": "Biomedical Text Mining and Ontologies",
+              "score": 0.0273,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G4203515147",
+          "display_name": "National Alliance for Medical Image Computing (NAMIC)",
+          "funder_award_id": "U54EB005149",
+          "funder_id": "https://openalex.org/F4320337363",
+          "funder_name": "National Institute of Biomedical Imaging and Bioengineering",
+          "funder_ror": "https://ror.org/00372qc85",
+          "provenance": "nih_exporter",
+          "amount": 39283649.0,
+          "currency": "USD",
+          "amount_usd": 39283649.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 2004,
+          "end_year": 2015,
+          "funding_type": "cooperative_agreement",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 783,
+          "sub_awards_count": 33,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T10052",
+            "name": "Medical Image Segmentation Techniques",
+            "score": 0.9111,
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T11636",
+              "name": "Artificial Intelligence in Healthcare and Education",
+              "score": 0.0247,
+              "field": "Medicine"
+            },
+            {
+              "id": "https://openalex.org/T14512",
+              "name": "Technology and Human Factors in Education and Health",
+              "score": 0.0137,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G95811799",
+          "display_name": "Silicon Graphics Prism Extreme 128P/1TB",
+          "funder_award_id": "S10RR023043",
+          "funder_id": "https://openalex.org/F4320332161",
+          "funder_name": "National Institutes of Health",
+          "funder_ror": "https://ror.org/01cwqze88",
+          "provenance": "nih_exporter",
+          "amount": 1510934.0,
+          "currency": "USD",
+          "amount_usd": 1510934.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 2006,
+          "end_year": 2009,
+          "funding_type": "grant",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 621,
+          "sub_awards_count": 1,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T10054",
+            "name": "Parallel Computing and Optimization Techniques",
+            "score": 0.9541,
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T10378",
+              "name": "Advanced MRI Techniques and Applications",
+              "score": 0.0113,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G4692786380",
+          "display_name": "The integrated Translational Health Research Institute of Virginia (iTHRIV): Using Data to Improve Health",
+          "funder_award_id": "UL1TR003015",
+          "funder_id": "https://openalex.org/F4320332161",
+          "funder_name": "National Institutes of Health",
+          "funder_ror": "https://ror.org/01cwqze88",
+          "provenance": "nih_exporter",
+          "amount": 20286057.0,
+          "currency": "USD",
+          "amount_usd": 20286057.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 2019,
+          "end_year": 2025,
+          "funding_type": "cooperative_agreement",
+          "research_scope": {
+            "is_research": true,
+            "basis": "programme_rule",
+            "tier": 4
+          },
+          "funded_outputs_count": 600,
+          "sub_awards_count": 0,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T11937",
+            "name": "Research Data Management Practices",
+            "score": 0.3635,
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T12168",
+              "name": "Health and Medical Research Impacts",
+              "score": 0.2236,
+              "field": "Medicine"
+            }
+          ]
+        }
+      ],
+      "engineering": [
+        {
+          "id": "https://openalex.org/G742712359",
+          "display_name": "Wellcome Trust Centre for Surgical and Interventional Sciences",
+          "funder_award_id": "203145/Z/16/Z",
+          "funder_id": "https://openalex.org/F4320311904",
+          "funder_name": "Wellcome Trust",
+          "funder_ror": "https://ror.org/029chgv08",
+          "provenance": "wellcome_trust",
+          "amount": 6565142.0,
+          "currency": "GBP",
+          "amount_usd": 8494667.18,
+          "amount_usd_basis": "daily_rate",
+          "start_year": 2017,
+          "end_year": 2022,
+          "funding_type": "grant",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 466,
+          "sub_awards_count": 0,
+          "parent_awards_count": 0,
+          "recipient_countries": [
+            {
+              "country_code": "GB",
+              "share": 1.0,
+              "amount_usd": 8494667.18,
+              "basis": "organisation_location"
+            }
+          ],
+          "institution_awarded_countries": [
+            "GB"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T11984",
+            "name": "Anatomy and Medical Technology",
+            "score": 0.4436,
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T10977",
+              "name": "Optical Imaging and Spectroscopy Techniques",
+              "score": 0.113,
+              "field": "Medicine"
+            },
+            {
+              "id": "https://openalex.org/T14512",
+              "name": "Technology and Human Factors in Education and Health",
+              "score": 0.1016,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G3799663561",
+          "display_name": "Novel Optical Diagnostics with Optical Coherence Tomography",
+          "funder_award_id": "R01EY011289",
+          "funder_id": "https://openalex.org/F4320337350",
+          "funder_name": "National Eye Institute",
+          "funder_ror": "https://ror.org/03wkg3b53",
+          "provenance": "nih_exporter",
+          "amount": 10709684.0,
+          "currency": "USD",
+          "amount_usd": 10709684.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 1985,
+          "end_year": 2030,
+          "funding_type": "research",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 379,
+          "sub_awards_count": 0,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T11569",
+            "name": "Optical Coherence Tomography Applications",
+            "score": 0.9976,
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T11438",
+              "name": "Retinal Imaging and Analysis",
+              "score": 0.0019,
+              "field": "Medicine"
+            },
+            {
+              "id": "https://openalex.org/T10170",
+              "name": "Retinal Diseases and Treatments",
+              "score": 0.0004,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G6941673650",
+          "display_name": "Photoacoustic / Optical / Ultrasonic Imaging of Sentinel Lymph Nodes and Metastas",
+          "funder_award_id": "U54CA136398",
+          "funder_id": "https://openalex.org/F4320337351",
+          "funder_name": "National Cancer Institute",
+          "funder_ror": "https://ror.org/040gcmg81",
+          "provenance": "nih_exporter",
+          "amount": 6024663.0,
+          "currency": "USD",
+          "amount_usd": 6024663.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 2008,
+          "end_year": 2013,
+          "funding_type": "cooperative_agreement",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 321,
+          "sub_awards_count": 9,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T12015",
+            "name": "Photoacoustic and Ultrasonic Imaging",
+            "score": 1.0,
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T12994",
+              "name": "Infrared Thermography in Medicine",
+              "score": 0.0,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G136923397",
+          "display_name": "A Resource on Medical Ultrasonic Transducer Technology",
+          "funder_award_id": "P41EB002182",
+          "funder_id": "https://openalex.org/F4320337363",
+          "funder_name": "National Institute of Biomedical Imaging and Bioengineering",
+          "funder_ror": "https://ror.org/00372qc85",
+          "provenance": "nih_exporter",
+          "amount": 13344950.0,
+          "currency": "USD",
+          "amount_usd": 13344950.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 1997,
+          "end_year": 2018,
+          "funding_type": "program",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 309,
+          "sub_awards_count": 2,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T10662",
+            "name": "Ultrasonics and Acoustic Wave Propagation",
+            "score": 0.7959,
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T10727",
+              "name": "Ultrasound Imaging and Elastography",
+              "score": 0.0456,
+              "field": "Medicine"
+            }
+          ]
+        }
+      ],
+      "environmental_climate": [
+        {
+          "id": "https://openalex.org/G3653777572",
+          "display_name": "The Avon Longitudinal Study of Parents and Children (ALSPAC): A multi- generation, longitudinal resource focusing on life course health and well- being.",
+          "funder_award_id": "217065/Z/19/Z",
+          "funder_id": "https://openalex.org/F4320311904",
+          "funder_name": "Wellcome Trust",
+          "funder_ror": "https://ror.org/029chgv08",
+          "provenance": "wellcome_trust",
+          "amount": 4163647.5,
+          "currency": "GBP",
+          "amount_usd": 5041599.28,
+          "amount_usd_basis": "daily_rate",
+          "start_year": 2019,
+          "end_year": 2024,
+          "funding_type": "grant",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 1615,
+          "sub_awards_count": 0,
+          "parent_awards_count": 0,
+          "recipient_countries": [
+            {
+              "country_code": "GB",
+              "share": 1.0,
+              "amount_usd": 5041599.28,
+              "basis": "organisation_location"
+            }
+          ],
+          "institution_awarded_countries": [
+            "GB"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T14393",
+            "name": "Health, Environment, Cognitive Aging",
+            "score": 0.3398,
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T11629",
+              "name": "Birth, Development, and Health",
+              "score": 0.2172,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G4467937127",
+          "display_name": "ALSPAC The Avon Longitudinal Study for Parents and Children: An international resource for population genomic and lifecourse epidemiology. Core programme support 2014-2019.",
+          "funder_award_id": "102215/Z/13/Z",
+          "funder_id": "https://openalex.org/F4320311904",
+          "funder_name": "Wellcome Trust",
+          "funder_ror": "https://ror.org/029chgv08",
+          "provenance": "wellcome_trust",
+          "amount": 4151221.0,
+          "currency": "GBP",
+          "amount_usd": 6903682.78,
+          "amount_usd_basis": "daily_rate",
+          "start_year": 2014,
+          "end_year": 2019,
+          "funding_type": "research",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 1107,
+          "sub_awards_count": 0,
+          "parent_awards_count": 0,
+          "recipient_countries": [
+            {
+              "country_code": "GB",
+              "share": 1.0,
+              "amount_usd": 6903682.78,
+              "basis": "organisation_location"
+            }
+          ],
+          "institution_awarded_countries": [
+            "GB"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T14393",
+            "name": "Health, Environment, Cognitive Aging",
+            "score": 0.488,
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T11629",
+              "name": "Birth, Development, and Health",
+              "score": 0.0854,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G9000876201",
+          "display_name": "Mount Sinai Center for Health and Environment Across the LifeSpan (HEALS)",
+          "funder_award_id": "P30ES023515",
+          "funder_id": "https://openalex.org/F4320337361",
+          "funder_name": "National Institute of Environmental Health Sciences",
+          "funder_ror": "https://ror.org/00j4k1h63",
+          "provenance": "nih_exporter",
+          "amount": 19684818.0,
+          "currency": "USD",
+          "amount_usd": 19684818.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 2014,
+          "end_year": 2028,
+          "funding_type": "program",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 946,
+          "sub_awards_count": 19,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T14393",
+            "name": "Health, Environment, Cognitive Aging",
+            "score": 0.998,
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T12168",
+              "name": "Health and Medical Research Impacts",
+              "score": 0.0002,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G9000912344",
+          "display_name": "The DUST Center: Hazardous Dust in Drylands - Exposure, Health Impacts, and Mitigation",
+          "funder_award_id": "P42ES004940",
+          "funder_id": "https://openalex.org/F4320337361",
+          "funder_name": "National Institute of Environmental Health Sciences",
+          "funder_ror": "https://ror.org/00j4k1h63",
+          "provenance": "nih_exporter",
+          "amount": 85226949.0,
+          "currency": "USD",
+          "amount_usd": 85226949.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 1990,
+          "end_year": 2030,
+          "funding_type": "program",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 715,
+          "sub_awards_count": 99,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T10790",
+            "name": "Heavy Metal Exposure and Toxicity",
+            "score": 0.4565,
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T11026",
+              "name": "Occupational and environmental lung diseases",
+              "score": 0.0685,
+              "field": "Medicine"
+            }
+          ]
+        }
+      ],
+      "social_sciences_policy": [
+        {
+          "id": "https://openalex.org/G422804853",
+          "display_name": "The National Longitudinal Study of Adolescent  to Adult Health",
+          "funder_award_id": "P01HD031921",
+          "funder_id": "https://openalex.org/F4320337611",
+          "funder_name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+          "funder_ror": "https://ror.org/04byxyr05",
+          "provenance": "nih_exporter",
+          "amount": 114165158.0,
+          "currency": "USD",
+          "amount_usd": 114165158.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 1994,
+          "end_year": 2021,
+          "funding_type": "program",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 2741,
+          "sub_awards_count": 29,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T10235",
+            "name": "Health disparities and outcomes",
+            "score": 0.895,
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T11629",
+              "name": "Birth, Development, and Health",
+              "score": 0.0329,
+              "field": "Medicine"
+            },
+            {
+              "id": "https://openalex.org/T13022",
+              "name": "Health and Medical Studies",
+              "score": 0.0162,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G4382320059",
+          "display_name": "Upgrading the Survey of Health, Ageing and Retirement in Europe – preparatory phase",
+          "funder_award_id": "211909",
+          "funder_id": "https://openalex.org/F4320320300",
+          "funder_name": "European Commission",
+          "funder_ror": "https://ror.org/00k4n6c32",
+          "provenance": "cordis",
+          "amount": 2499842.08,
+          "currency": "EUR",
+          "amount_usd": 3680017.53,
+          "amount_usd_basis": "daily_rate",
+          "start_year": 2008,
+          "end_year": 2009,
+          "funding_type": "infrastructure",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 1502,
+          "sub_awards_count": 0,
+          "parent_awards_count": 0,
+          "recipient_countries": [
+            {
+              "country_code": "DE",
+              "share": 0.227,
+              "amount_usd": 835280.17,
+              "basis": "organisation_location"
+            },
+            {
+              "country_code": "IT",
+              "share": 0.1305,
+              "amount_usd": 480128.69,
+              "basis": "organisation_location"
+            },
+            {
+              "country_code": "DK",
+              "share": 0.0637,
+              "amount_usd": 234248.07,
+              "basis": "organisation_location"
+            },
+            {
+              "country_code": "NL",
+              "share": 0.0618,
+              "amount_usd": 227362.75,
+              "basis": "organisation_location"
+            },
+            {
+              "country_code": "IL",
+              "share": 0.0564,
+              "amount_usd": 207715.12,
+              "basis": "organisation_location"
+            },
+            {
+              "country_code": "CH",
+              "share": 0.0562,
+              "amount_usd": 206993.83,
+              "basis": "organisation_location"
+            },
+            {
+              "country_code": "IE",
+              "share": 0.0562,
+              "amount_usd": 206765.67,
+              "basis": "organisation_location"
+            },
+            {
+              "country_code": "FR",
+              "share": 0.0511,
+              "amount_usd": 188104.29,
+              "basis": "organisation_location"
+            },
+            {
+              "country_code": "AT",
+              "share": 0.0502,
+              "amount_usd": 184630.34,
+              "basis": "organisation_location"
+            },
+            {
+              "country_code": "BE",
+              "share": 0.0492,
+              "amount_usd": 181160.09,
+              "basis": "organisation_location"
+            },
+            {
+              "country_code": "ES",
+              "share": 0.0485,
+              "amount_usd": 178550.95,
+              "basis": "organisation_location"
+            },
+            {
+              "country_code": "GR",
+              "share": 0.0468,
+              "amount_usd": 172250.75,
+              "basis": "organisation_location"
+            },
+            {
+              "country_code": "CZ",
+              "share": 0.0394,
+              "amount_usd": 145003.87,
+              "basis": "organisation_location"
+            },
+            {
+              "country_code": "PL",
+              "share": 0.037,
+              "amount_usd": 136138.71,
+              "basis": "organisation_location"
+            },
+            {
+              "country_code": "SI",
+              "share": 0.026,
+              "amount_usd": 95684.23,
+              "basis": "organisation_location"
+            }
+          ],
+          "institution_awarded_countries": [
+            "DE"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T13695",
+            "name": "Aging, Elder Care, and Social Issues",
+            "score": 0.3369,
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T12811",
+              "name": "Aging, Health, and Disability",
+              "score": 0.155,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G8076868539",
+          "display_name": "Integrative Pathways to Health and Illness",
+          "funder_award_id": "P01AG020166",
+          "funder_id": "https://openalex.org/F4320337337",
+          "funder_name": "National Institute on Aging",
+          "funder_ror": "https://ror.org/049v75w11",
+          "provenance": "nih_exporter",
+          "amount": 50562681.0,
+          "currency": "USD",
+          "amount_usd": 50562681.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 2002,
+          "end_year": 2018,
+          "funding_type": "program",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 1224,
+          "sub_awards_count": 22,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T10235",
+            "name": "Health disparities and outcomes",
+            "score": 0.7266,
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T12947",
+              "name": "Health, psychology, and well-being",
+              "score": 0.1986,
+              "field": "Health Professions"
+            },
+            {
+              "id": "https://openalex.org/T11959",
+              "name": "Employment and Welfare Studies",
+              "score": 0.0079,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G1474330252",
+          "display_name": "Monitoring Social Change: Health and Human Capital from Childhood to Adulthood",
+          "funder_award_id": "R01HD030880",
+          "funder_id": "https://openalex.org/F4320337611",
+          "funder_name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+          "funder_ror": "https://ror.org/04byxyr05",
+          "provenance": "nih_exporter",
+          "amount": 29549035.0,
+          "currency": "USD",
+          "amount_usd": 29549035.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 1994,
+          "end_year": 2026,
+          "funding_type": "research",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 932,
+          "sub_awards_count": 0,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T11556",
+            "name": "Poverty, Education, and Child Welfare",
+            "score": 0.4512,
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T10596",
+              "name": "Child Nutrition and Water Access",
+              "score": 0.2781,
+              "field": "Nursing"
+            },
+            {
+              "id": "https://openalex.org/T11629",
+              "name": "Birth, Development, and Health",
+              "score": 0.0437,
+              "field": "Medicine"
+            }
+          ]
+        }
+      ],
+      "biochemistry_genetics": [
+        {
+          "id": "https://openalex.org/G9000862353",
+          "display_name": "Molecular and Cellular Basis for Digestive Diseases",
+          "funder_award_id": "P30DK058404",
+          "funder_id": "https://openalex.org/F4320337357",
+          "funder_name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+          "funder_ror": "https://ror.org/00adh9b73",
+          "provenance": "nih_exporter",
+          "amount": 28590505.0,
+          "currency": "USD",
+          "amount_usd": 28590505.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 2000,
+          "end_year": 2027,
+          "funding_type": "program",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 3019,
+          "sub_awards_count": 32,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T10066",
+            "name": "Gut microbiota and health",
+            "score": 0.7896,
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T13199",
+              "name": "Digestive system and related health",
+              "score": 0.0883,
+              "field": "Medicine"
+            },
+            {
+              "id": "https://openalex.org/T10134",
+              "name": "Inflammatory Bowel Disease",
+              "score": 0.0186,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G4805497331",
+          "display_name": "The Avon Longitudinal Study of Parents and Children: An international resource for populationgenomics and lifecourse epidemiology. Core Programme Support 2011-2015 and Core programme support 2014-2019",
+          "funder_award_id": "MC_PC_15018",
+          "funder_id": "https://openalex.org/F4320334626",
+          "funder_name": "Medical Research Council",
+          "funder_ror": "https://ror.org/03x94j517",
+          "provenance": "gateway_to_research",
+          "amount": 7093409.0,
+          "currency": "GBP",
+          "amount_usd": 11403877.07,
+          "amount_usd_basis": "daily_rate",
+          "start_year": 2011,
+          "end_year": 2019,
+          "funding_type": "partnership_and_contribution",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 2295,
+          "sub_awards_count": 0,
+          "parent_awards_count": 0,
+          "recipient_countries": [
+            {
+              "country_code": "GB",
+              "share": 1.0,
+              "amount_usd": 11403877.07,
+              "basis": "organisation_location"
+            }
+          ],
+          "institution_awarded_countries": [
+            "GB"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T10261",
+            "name": "Genetic Associations and Epidemiology",
+            "score": 0.9131,
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T11629",
+              "name": "Birth, Development, and Health",
+              "score": 0.0084,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G1221135887",
+          "display_name": "Mays Cancer Center at UT Health SA",
+          "funder_award_id": "P30CA054174",
+          "funder_id": "https://openalex.org/F4320337351",
+          "funder_name": "National Cancer Institute",
+          "funder_ror": "https://ror.org/040gcmg81",
+          "provenance": "nih_exporter",
+          "amount": 70823063.0,
+          "currency": "USD",
+          "amount_usd": 70823063.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 1991,
+          "end_year": 2031,
+          "funding_type": "program",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 1867,
+          "sub_awards_count": 70,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T13656",
+            "name": "Science, Research, and Medicine",
+            "score": 0.4351,
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T12168",
+              "name": "Health and Medical Research Impacts",
+              "score": 0.2678,
+              "field": "Medicine"
+            },
+            {
+              "id": "https://openalex.org/T10556",
+              "name": "Global Cancer Incidence and Screening",
+              "score": 0.2092,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G5805295236",
+          "display_name": "MRC Centre for Neuropsychiatric Genetics and Genomics",
+          "funder_award_id": "MR/L010305/1",
+          "funder_id": "https://openalex.org/F4320334626",
+          "funder_name": "Medical Research Council",
+          "funder_ror": "https://ror.org/03x94j517",
+          "provenance": "gateway_to_research",
+          "amount": 1866704.0,
+          "currency": "GBP",
+          "amount_usd": 2924950.25,
+          "amount_usd_basis": "daily_rate",
+          "start_year": 2014,
+          "end_year": 2019,
+          "funding_type": "research",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 1780,
+          "sub_awards_count": 0,
+          "parent_awards_count": 0,
+          "recipient_countries": [
+            {
+              "country_code": "GB",
+              "share": 1.0,
+              "amount_usd": 2924950.25,
+              "basis": "organisation_location"
+            }
+          ],
+          "institution_awarded_countries": [
+            "GB"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T10261",
+            "name": "Genetic Associations and Epidemiology",
+            "score": 0.8516,
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T10023",
+              "name": "Schizophrenia research and treatment",
+              "score": 0.1063,
+              "field": "Medicine"
+            }
+          ]
+        }
+      ],
+      "neuroscience": [
+        {
+          "id": "https://openalex.org/G3391363240",
+          "display_name": "Mapping the Human Connectome: Structure, Function, and Heritability",
+          "funder_award_id": "U54MH091657",
+          "funder_id": "https://openalex.org/F4320337346",
+          "funder_name": "National Institute of Mental Health",
+          "funder_ror": "https://ror.org/04xeg9z08",
+          "provenance": "nih_exporter",
+          "amount": 34720662.0,
+          "currency": "USD",
+          "amount_usd": 34720662.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 2010,
+          "end_year": 2016,
+          "funding_type": "cooperative_agreement",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 2419,
+          "sub_awards_count": 0,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T10241",
+            "name": "Functional Brain Connectivity Studies",
+            "score": 0.9912,
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T11304",
+              "name": "Advanced Neuroimaging Techniques and Applications",
+              "score": 0.0087,
+              "field": "Medicine"
+            },
+            {
+              "id": "https://openalex.org/T10378",
+              "name": "Advanced MRI Techniques and Applications",
+              "score": 0.0,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G95754455",
+          "display_name": "Mayo Alzheimer's Disease Research Center",
+          "funder_award_id": "P50AG016574",
+          "funder_id": "https://openalex.org/F4320337337",
+          "funder_name": "National Institute on Aging",
+          "funder_ror": "https://ror.org/049v75w11",
+          "provenance": "nih_exporter",
+          "amount": 38272561.0,
+          "currency": "USD",
+          "amount_usd": 38272561.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 1999,
+          "end_year": 2022,
+          "funding_type": "program",
+          "research_scope": {
+            "is_research": true,
+            "basis": "programme_rule",
+            "tier": 4
+          },
+          "funded_outputs_count": 2068,
+          "sub_awards_count": 28,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T10086",
+            "name": "Alzheimer's disease research and treatments",
+            "score": 0.8438,
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T10009",
+              "name": "Dementia and Cognitive Impairment Research",
+              "score": 0.1544,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G9000911928",
+          "display_name": "ABCD-USA Consortium: Data Analysis, Informatics and Resource Center",
+          "funder_award_id": "U24DA041123",
+          "funder_id": "https://openalex.org/F4320337347",
+          "funder_name": "National Institute on Drug Abuse",
+          "funder_ror": "https://ror.org/00fq5cm18",
+          "provenance": "nih_exporter",
+          "amount": 51465884.0,
+          "currency": "USD",
+          "amount_usd": 51465884.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 2015,
+          "end_year": 2027,
+          "funding_type": "cooperative_agreement",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 1721,
+          "sub_awards_count": 0,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T10241",
+            "name": "Functional Brain Connectivity Studies",
+            "score": 0.5576,
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T10378",
+              "name": "Advanced MRI Techniques and Applications",
+              "score": 0.079,
+              "field": "Medicine"
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/G4875156105",
+          "display_name": "Risk Factors, Pathology, and Clinical Expressions of AD",
+          "funder_award_id": "R01AG015819",
+          "funder_id": "https://openalex.org/F4320337337",
+          "funder_name": "National Institute on Aging",
+          "funder_ror": "https://ror.org/049v75w11",
+          "provenance": "nih_exporter",
+          "amount": 22219864.0,
+          "currency": "USD",
+          "amount_usd": 22219864.0,
+          "amount_usd_basis": "usd_native",
+          "start_year": 1998,
+          "end_year": 2026,
+          "funding_type": "research",
+          "research_scope": {
+            "is_research": true,
+            "basis": "funder_default",
+            "tier": 1
+          },
+          "funded_outputs_count": 1518,
+          "sub_awards_count": 0,
+          "parent_awards_count": 0,
+          "recipient_countries": [],
+          "institution_awarded_countries": [
+            "US"
+          ],
+          "primary_topic": {
+            "id": "https://openalex.org/T10086",
+            "name": "Alzheimer's disease research and treatments",
+            "score": 0.876,
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          "health_topics": [
+            {
+              "id": "https://openalex.org/T10009",
+              "name": "Dementia and Cognitive Impairment Research",
+              "score": 0.1227,
+              "field": "Medicine"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "pillar4_funders": {
+    "top_funders_all_awards": [
+      {
+        "key": "https://openalex.org/F4320321001",
+        "key_display_name": "National Natural Science Foundation of China",
+        "count": 1180478
+      },
+      {
+        "key": "https://openalex.org/F4320334764",
+        "key_display_name": "Japan Society for the Promotion of Science",
+        "count": 1167558
+      },
+      {
+        "key": "https://openalex.org/F4320306076",
+        "key_display_name": "National Science Foundation",
+        "count": 693452
+      },
+      {
+        "key": "https://openalex.org/F4320334593",
+        "key_display_name": "Natural Sciences and Engineering Research Council of Canada",
+        "count": 396637
+      },
+      {
+        "key": "https://openalex.org/F4320335551",
+        "key_display_name": "Erasmus+",
+        "count": 327509
+      },
+      {
+        "key": "https://openalex.org/F4320320879",
+        "key_display_name": "Deutsche Forschungsgemeinschaft",
+        "count": 278557
+      },
+      {
+        "key": "https://openalex.org/F4320332161",
+        "key_display_name": "National Institutes of Health",
+        "count": 237795
+      },
+      {
+        "key": "https://openalex.org/F2461203286",
+        "key_display_name": "National Science and Technology Council",
+        "count": 232892
+      },
+      {
+        "key": "https://openalex.org/F4320321114",
+        "key_display_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+        "count": 221742
+      },
+      {
+        "key": "https://openalex.org/F4320320997",
+        "key_display_name": "Fundação de Amparo à Pesquisa do Estado de São Paulo",
+        "count": 169472
+      },
+      {
+        "key": "https://openalex.org/F4320337375",
+        "key_display_name": "National Center for Research Resources",
+        "count": 156961
+      },
+      {
+        "key": "https://openalex.org/F4320321079",
+        "key_display_name": "Russian Foundation for Basic Research",
+        "count": 151117
+      },
+      {
+        "key": "https://openalex.org/F4320321543",
+        "key_display_name": "China Postdoctoral Science Foundation",
+        "count": 141336
+      },
+      {
+        "key": "https://openalex.org/F4320335777",
+        "key_display_name": "National Key Research and Development Program of China",
+        "count": 139000
+      },
+      {
+        "key": "https://openalex.org/F4320335787",
+        "key_display_name": "Fundamental Research Funds for the Central Universities",
+        "count": 137779
+      },
+      {
+        "key": "https://openalex.org/F4320337351",
+        "key_display_name": "National Cancer Institute",
+        "count": 137741
+      },
+      {
+        "key": "https://openalex.org/F4320306114",
+        "key_display_name": "U.S. Department of Agriculture",
+        "count": 127719
+      },
+      {
+        "key": "https://openalex.org/F4320334617",
+        "key_display_name": "Social Sciences and Humanities Research Council of Canada",
+        "count": 125839
+      },
+      {
+        "key": "https://openalex.org/F4320334779",
+        "key_display_name": "Fundação para a Ciência e a Tecnologia",
+        "count": 123980
+      },
+      {
+        "key": "https://openalex.org/F4320306078",
+        "key_display_name": "U.S. Department of Defense",
+        "count": 122512
+      },
+      {
+        "key": "https://openalex.org/F4320322120",
+        "key_display_name": "National Research Foundation of Korea",
+        "count": 118300
+      },
+      {
+        "key": "https://openalex.org/F4320321739",
+        "key_display_name": "Secretaría de Ciencia, Humanidades, Tecnología e Innovación",
+        "count": 114871
+      },
+      {
+        "key": "https://openalex.org/F4320322025",
+        "key_display_name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+        "count": 111079
+      },
+      {
+        "key": "https://openalex.org/F4320334506",
+        "key_display_name": "Canadian Institutes of Health Research",
+        "count": 105438
+      },
+      {
+        "key": "https://openalex.org/F4320337338",
+        "key_display_name": "National Heart, Lung, and Blood Institute",
+        "count": 101496
+      },
+      {
+        "key": "https://openalex.org/F4320320924",
+        "key_display_name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung",
+        "count": 100358
+      },
+      {
+        "key": "https://openalex.org/F4320337355",
+        "key_display_name": "National Institute of Allergy and Infectious Diseases",
+        "count": 94796
+      },
+      {
+        "key": "https://openalex.org/F4320320300",
+        "key_display_name": "European Commission",
+        "count": 93966
+      },
+      {
+        "key": "https://openalex.org/F4320332162",
+        "key_display_name": "Centers for Disease Control and Prevention",
+        "count": 90906
+      },
+      {
+        "key": "https://openalex.org/F4320335598",
+        "key_display_name": "Agencia Estatal de Investigación",
+        "count": 89203
+      }
+    ],
+    "top_funders_health_awards": [
+      {
+        "key": "https://openalex.org/F4320334764",
+        "key_display_name": "Japan Society for the Promotion of Science",
+        "count": 365814
+      },
+      {
+        "key": "https://openalex.org/F4320332161",
+        "key_display_name": "National Institutes of Health",
+        "count": 111686
+      },
+      {
+        "key": "https://openalex.org/F4320337375",
+        "key_display_name": "National Center for Research Resources",
+        "count": 89713
+      },
+      {
+        "key": "https://openalex.org/F4320332162",
+        "key_display_name": "Centers for Disease Control and Prevention",
+        "count": 63363
+      },
+      {
+        "key": "https://openalex.org/F4320334506",
+        "key_display_name": "Canadian Institutes of Health Research",
+        "count": 61089
+      },
+      {
+        "key": "https://openalex.org/F4320337351",
+        "key_display_name": "National Cancer Institute",
+        "count": 59866
+      },
+      {
+        "key": "https://openalex.org/F2461203286",
+        "key_display_name": "National Science and Technology Council",
+        "count": 45627
+      },
+      {
+        "key": "https://openalex.org/F4320321001",
+        "key_display_name": "National Natural Science Foundation of China",
+        "count": 45441
+      },
+      {
+        "key": "https://openalex.org/F4320337338",
+        "key_display_name": "National Heart, Lung, and Blood Institute",
+        "count": 45087
+      },
+      {
+        "key": "https://openalex.org/F4320337355",
+        "key_display_name": "National Institute of Allergy and Infectious Diseases",
+        "count": 39072
+      },
+      {
+        "key": "https://openalex.org/F4320332175",
+        "key_display_name": "Health Resources and Services Administration",
+        "count": 38176
+      },
+      {
+        "key": "https://openalex.org/F4320334593",
+        "key_display_name": "Natural Sciences and Engineering Research Council of Canada",
+        "count": 37349
+      },
+      {
+        "key": "https://openalex.org/F4320320997",
+        "key_display_name": "Fundação de Amparo à Pesquisa do Estado de São Paulo",
+        "count": 32595
+      },
+      {
+        "key": "https://openalex.org/F4320306076",
+        "key_display_name": "National Science Foundation",
+        "count": 31896
+      },
+      {
+        "key": "https://openalex.org/F4320337357",
+        "key_display_name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+        "count": 29601
+      },
+      {
+        "key": "https://openalex.org/F4320321114",
+        "key_display_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+        "count": 27497
+      },
+      {
+        "key": "https://openalex.org/F4320320879",
+        "key_display_name": "Deutsche Forschungsgemeinschaft",
+        "count": 26057
+      },
+      {
+        "key": "https://openalex.org/F4320332164",
+        "key_display_name": "Substance Abuse and Mental Health Services Administration",
+        "count": 24563
+      },
+      {
+        "key": "https://openalex.org/F4320337359",
+        "key_display_name": "National Institute of Neurological Disorders and Stroke",
+        "count": 24127
+      },
+      {
+        "key": "https://openalex.org/F4320306114",
+        "key_display_name": "U.S. Department of Agriculture",
+        "count": 23864
+      },
+      {
+        "key": "https://openalex.org/F4320306127",
+        "key_display_name": "U.S. Department of Veterans Affairs",
+        "count": 23647
+      },
+      {
+        "key": "https://openalex.org/F4320306139",
+        "key_display_name": "Robert Wood Johnson Foundation",
+        "count": 22649
+      },
+      {
+        "key": "https://openalex.org/F4320306078",
+        "key_display_name": "U.S. Department of Defense",
+        "count": 21388
+      },
+      {
+        "key": "https://openalex.org/F4320337337",
+        "key_display_name": "National Institute on Aging",
+        "count": 21097
+      },
+      {
+        "key": "https://openalex.org/F4320334705",
+        "key_display_name": "National Health and Medical Research Council",
+        "count": 20891
+      },
+      {
+        "key": "https://openalex.org/F4320338273",
+        "key_display_name": "Congressionally Directed Medical Research Programs",
+        "count": 19152
+      },
+      {
+        "key": "https://openalex.org/F4320337611",
+        "key_display_name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+        "count": 18775
+      },
+      {
+        "key": "https://openalex.org/F4320320924",
+        "key_display_name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung",
+        "count": 17263
+      },
+      {
+        "key": "https://openalex.org/F4320337346",
+        "key_display_name": "National Institute of Mental Health",
+        "count": 17172
+      },
+      {
+        "key": "https://openalex.org/F4320334779",
+        "key_display_name": "Fundação para a Ciência e a Tecnologia",
+        "count": 16815
+      },
+      {
+        "key": "https://openalex.org/F4320321945",
+        "key_display_name": "Ministry of Health, Labour and Welfare",
+        "count": 16384
+      },
+      {
+        "key": "https://openalex.org/F4320332177",
+        "key_display_name": "Agency for Healthcare Research and Quality",
+        "count": 15689
+      },
+      {
+        "key": "https://openalex.org/F4320306137",
+        "key_display_name": "Bill and Melinda Gates Foundation",
+        "count": 14870
+      },
+      {
+        "key": "https://openalex.org/F4320311904",
+        "key_display_name": "Wellcome Trust",
+        "count": 14773
+      },
+      {
+        "key": "https://openalex.org/F4320321007",
+        "key_display_name": "ZonMw",
+        "count": 14541
+      }
+    ],
+    "top_funders_health_awards_with_amount": [
+      {
+        "key": "https://openalex.org/F4320334764",
+        "key_display_name": "Japan Society for the Promotion of Science",
+        "count": 364915
+      },
+      {
+        "key": "https://openalex.org/F4320332161",
+        "key_display_name": "National Institutes of Health",
+        "count": 94897
+      },
+      {
+        "key": "https://openalex.org/F4320334506",
+        "key_display_name": "Canadian Institutes of Health Research",
+        "count": 61089
+      },
+      {
+        "key": "https://openalex.org/F4320332162",
+        "key_display_name": "Centers for Disease Control and Prevention",
+        "count": 56335
+      },
+      {
+        "key": "https://openalex.org/F2461203286",
+        "key_display_name": "National Science and Technology Council",
+        "count": 45627
+      },
+      {
+        "key": "https://openalex.org/F4320321001",
+        "key_display_name": "National Natural Science Foundation of China",
+        "count": 45441
+      },
+      {
+        "key": "https://openalex.org/F4320337351",
+        "key_display_name": "National Cancer Institute",
+        "count": 39932
+      },
+      {
+        "key": "https://openalex.org/F4320334593",
+        "key_display_name": "Natural Sciences and Engineering Research Council of Canada",
+        "count": 37349
+      },
+      {
+        "key": "https://openalex.org/F4320337338",
+        "key_display_name": "National Heart, Lung, and Blood Institute",
+        "count": 36079
+      },
+      {
+        "key": "https://openalex.org/F4320306076",
+        "key_display_name": "National Science Foundation",
+        "count": 31791
+      },
+      {
+        "key": "https://openalex.org/F4320337355",
+        "key_display_name": "National Institute of Allergy and Infectious Diseases",
+        "count": 30085
+      },
+      {
+        "key": "https://openalex.org/F4320321114",
+        "key_display_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+        "count": 27439
+      },
+      {
+        "key": "https://openalex.org/F4320337357",
+        "key_display_name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+        "count": 24435
+      },
+      {
+        "key": "https://openalex.org/F4320306114",
+        "key_display_name": "U.S. Department of Agriculture",
+        "count": 23140
+      },
+      {
+        "key": "https://openalex.org/F4320306139",
+        "key_display_name": "Robert Wood Johnson Foundation",
+        "count": 22649
+      },
+      {
+        "key": "https://openalex.org/F4320306078",
+        "key_display_name": "U.S. Department of Defense",
+        "count": 21042
+      },
+      {
+        "key": "https://openalex.org/F4320332175",
+        "key_display_name": "Health Resources and Services Administration",
+        "count": 20024
+      },
+      {
+        "key": "https://openalex.org/F4320334705",
+        "key_display_name": "National Health and Medical Research Council",
+        "count": 19955
+      },
+      {
+        "key": "https://openalex.org/F4320337359",
+        "key_display_name": "National Institute of Neurological Disorders and Stroke",
+        "count": 19738
+      },
+      {
+        "key": "https://openalex.org/F4320338273",
+        "key_display_name": "Congressionally Directed Medical Research Programs",
+        "count": 19116
+      },
+      {
+        "key": "https://openalex.org/F4320320924",
+        "key_display_name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung",
+        "count": 17263
+      },
+      {
+        "key": "https://openalex.org/F4320321945",
+        "key_display_name": "Ministry of Health, Labour and Welfare",
+        "count": 16264
+      },
+      {
+        "key": "https://openalex.org/F4320337337",
+        "key_display_name": "National Institute on Aging",
+        "count": 15776
+      },
+      {
+        "key": "https://openalex.org/F4320337611",
+        "key_display_name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+        "count": 14932
+      },
+      {
+        "key": "https://openalex.org/F4320306137",
+        "key_display_name": "Bill and Melinda Gates Foundation",
+        "count": 14870
+      },
+      {
+        "key": "https://openalex.org/F4320337346",
+        "key_display_name": "National Institute of Mental Health",
+        "count": 14380
+      },
+      {
+        "key": "https://openalex.org/F4320311904",
+        "key_display_name": "Wellcome Trust",
+        "count": 12998
+      },
+      {
+        "key": "https://openalex.org/F4320332177",
+        "key_display_name": "Agency for Healthcare Research and Quality",
+        "count": 12914
+      },
+      {
+        "key": "https://openalex.org/F4320337347",
+        "key_display_name": "National Institute on Drug Abuse",
+        "count": 12845
+      },
+      {
+        "key": "https://openalex.org/F4320335551",
+        "key_display_name": "Erasmus+",
+        "count": 12779
+      },
+      {
+        "key": "https://openalex.org/F4320334617",
+        "key_display_name": "Social Sciences and Humanities Research Council of Canada",
+        "count": 11800
+      },
+      {
+        "key": "https://openalex.org/F4320335598",
+        "key_display_name": "Agencia Estatal de Investigación",
+        "count": 10799
+      },
+      {
+        "key": "https://openalex.org/F4320319990",
+        "key_display_name": "National Institute for Health and Care Research",
+        "count": 10683
+      },
+      {
+        "key": "https://openalex.org/F4320334626",
+        "key_display_name": "Medical Research Council",
+        "count": 9257
+      },
+      {
+        "key": "https://openalex.org/F4320337354",
+        "key_display_name": "National Institute of General Medical Sciences",
+        "count": 9253
+      }
+    ],
+    "health_awards_funder_ror_null": 36886,
+    "health_awards_funder_country_null": null,
+    "funders_by_country_top30": [
+      {
+        "key": "https://openalex.org/countries/US",
+        "key_display_name": "United States",
+        "count": 15229
+      },
+      {
+        "key": "https://openalex.org/countries/CN",
+        "key_display_name": "China",
+        "count": 3667
+      },
+      {
+        "key": "https://openalex.org/countries/GB",
+        "key_display_name": "United Kingdom",
+        "count": 2254
+      },
+      {
+        "key": "https://openalex.org/countries/CA",
+        "key_display_name": "Canada",
+        "count": 1934
+      },
+      {
+        "key": "https://openalex.org/countries/AU",
+        "key_display_name": "Australia",
+        "count": 1678
+      },
+      {
+        "key": "https://openalex.org/countries/JP",
+        "key_display_name": "Japan",
+        "count": 1161
+      },
+      {
+        "key": "https://openalex.org/countries/DE",
+        "key_display_name": "Germany",
+        "count": 1123
+      },
+      {
+        "key": "https://openalex.org/countries/FR",
+        "key_display_name": "France",
+        "count": 932
+      },
+      {
+        "key": "https://openalex.org/countries/IN",
+        "key_display_name": "India",
+        "count": 753
+      },
+      {
+        "key": "https://openalex.org/countries/KR",
+        "key_display_name": "South Korea",
+        "count": 705
+      },
+      {
+        "key": "https://openalex.org/countries/ES",
+        "key_display_name": "Spain",
+        "count": 630
+      },
+      {
+        "key": "https://openalex.org/countries/SE",
+        "key_display_name": "Sweden",
+        "count": 614
+      },
+      {
+        "key": "https://openalex.org/countries/IT",
+        "key_display_name": "Italy",
+        "count": 554
+      },
+      {
+        "key": "https://openalex.org/countries/CH",
+        "key_display_name": "Switzerland",
+        "count": 542
+      },
+      {
+        "key": "https://openalex.org/countries/NL",
+        "key_display_name": "Netherlands",
+        "count": 537
+      },
+      {
+        "key": "https://openalex.org/countries/DK",
+        "key_display_name": "Denmark",
+        "count": 441
+      },
+      {
+        "key": "https://openalex.org/countries/BR",
+        "key_display_name": "Brazil",
+        "count": 404
+      },
+      {
+        "key": "https://openalex.org/countries/FI",
+        "key_display_name": "Finland",
+        "count": 327
+      },
+      {
+        "key": "https://openalex.org/countries/IR",
+        "key_display_name": "Iran",
+        "count": 268
+      },
+      {
+        "key": "https://openalex.org/countries/BE",
+        "key_display_name": "Belgium",
+        "count": 261
+      },
+      {
+        "key": "https://openalex.org/countries/NZ",
+        "key_display_name": "New Zealand",
+        "count": 260
+      },
+      {
+        "key": "https://openalex.org/countries/NO",
+        "key_display_name": "Norway",
+        "count": 242
+      },
+      {
+        "key": "https://openalex.org/countries/TW",
+        "key_display_name": "Taiwan",
+        "count": 239
+      },
+      {
+        "key": "https://openalex.org/countries/TH",
+        "key_display_name": "Thailand",
+        "count": 218
+      },
+      {
+        "key": "https://openalex.org/countries/ZA",
+        "key_display_name": "South Africa",
+        "count": 193
+      },
+      {
+        "key": "https://openalex.org/countries/TR",
+        "key_display_name": "Turkey",
+        "count": 189
+      },
+      {
+        "key": "https://openalex.org/countries/AT",
+        "key_display_name": "Austria",
+        "count": 184
+      },
+      {
+        "key": "https://openalex.org/countries/PL",
+        "key_display_name": "Poland",
+        "count": 176
+      },
+      {
+        "key": "https://openalex.org/countries/IE",
+        "key_display_name": "Ireland",
+        "count": 175
+      },
+      {
+        "key": "https://openalex.org/countries/IL",
+        "key_display_name": "Israel",
+        "count": 172
+      },
+      {
+        "key": "https://openalex.org/countries/SG",
+        "key_display_name": "Singapore",
+        "count": 170
+      },
+      {
+        "key": "https://openalex.org/countries/ID",
+        "key_display_name": "Indonesia",
+        "count": 161
+      },
+      {
+        "key": "https://openalex.org/countries/MY",
+        "key_display_name": "Malaysia",
+        "count": 161
+      },
+      {
+        "key": "https://openalex.org/countries/PT",
+        "key_display_name": "Portugal",
+        "count": 157
+      },
+      {
+        "key": "https://openalex.org/countries/RU",
+        "key_display_name": "Russia",
+        "count": 151
+      }
+    ],
+    "funders_with_awards_by_country_top30": [
+      {
+        "key": "https://openalex.org/countries/US",
+        "key_display_name": "United States",
+        "count": 9867
+      },
+      {
+        "key": "https://openalex.org/countries/CN",
+        "key_display_name": "China",
+        "count": 3616
+      },
+      {
+        "key": "https://openalex.org/countries/GB",
+        "key_display_name": "United Kingdom",
+        "count": 1709
+      },
+      {
+        "key": "https://openalex.org/countries/CA",
+        "key_display_name": "Canada",
+        "count": 1310
+      },
+      {
+        "key": "https://openalex.org/countries/AU",
+        "key_display_name": "Australia",
+        "count": 1143
+      },
+      {
+        "key": "https://openalex.org/countries/JP",
+        "key_display_name": "Japan",
+        "count": 955
+      },
+      {
+        "key": "https://openalex.org/countries/DE",
+        "key_display_name": "Germany",
+        "count": 842
+      },
+      {
+        "key": "https://openalex.org/countries/FR",
+        "key_display_name": "France",
+        "count": 734
+      },
+      {
+        "key": "https://openalex.org/countries/IN",
+        "key_display_name": "India",
+        "count": 655
+      },
+      {
+        "key": "https://openalex.org/countries/KR",
+        "key_display_name": "South Korea",
+        "count": 575
+      },
+      {
+        "key": "https://openalex.org/countries/ES",
+        "key_display_name": "Spain",
+        "count": 560
+      },
+      {
+        "key": "https://openalex.org/countries/SE",
+        "key_display_name": "Sweden",
+        "count": 510
+      },
+      {
+        "key": "https://openalex.org/countries/IT",
+        "key_display_name": "Italy",
+        "count": 437
+      },
+      {
+        "key": "https://openalex.org/countries/CH",
+        "key_display_name": "Switzerland",
+        "count": 409
+      },
+      {
+        "key": "https://openalex.org/countries/NL",
+        "key_display_name": "Netherlands",
+        "count": 395
+      },
+      {
+        "key": "https://openalex.org/countries/BR",
+        "key_display_name": "Brazil",
+        "count": 378
+      },
+      {
+        "key": "https://openalex.org/countries/DK",
+        "key_display_name": "Denmark",
+        "count": 350
+      },
+      {
+        "key": "https://openalex.org/countries/FI",
+        "key_display_name": "Finland",
+        "count": 259
+      },
+      {
+        "key": "https://openalex.org/countries/IR",
+        "key_display_name": "Iran",
+        "count": 253
+      },
+      {
+        "key": "https://openalex.org/countries/TW",
+        "key_display_name": "Taiwan",
+        "count": 228
+      },
+      {
+        "key": "https://openalex.org/countries/BE",
+        "key_display_name": "Belgium",
+        "count": 216
+      },
+      {
+        "key": "https://openalex.org/countries/TH",
+        "key_display_name": "Thailand",
+        "count": 203
+      },
+      {
+        "key": "https://openalex.org/countries/NO",
+        "key_display_name": "Norway",
+        "count": 189
+      },
+      {
+        "key": "https://openalex.org/countries/TR",
+        "key_display_name": "Turkey",
+        "count": 182
+      },
+      {
+        "key": "https://openalex.org/countries/NZ",
+        "key_display_name": "New Zealand",
+        "count": 178
+      },
+      {
+        "key": "https://openalex.org/countries/PL",
+        "key_display_name": "Poland",
+        "count": 155
+      },
+      {
+        "key": "https://openalex.org/countries/MY",
+        "key_display_name": "Malaysia",
+        "count": 151
+      },
+      {
+        "key": "https://openalex.org/countries/SG",
+        "key_display_name": "Singapore",
+        "count": 151
+      },
+      {
+        "key": "https://openalex.org/countries/ID",
+        "key_display_name": "Indonesia",
+        "count": 146
+      },
+      {
+        "key": "https://openalex.org/countries/PT",
+        "key_display_name": "Portugal",
+        "count": 146
+      },
+      {
+        "key": "https://openalex.org/countries/MX",
+        "key_display_name": "Mexico",
+        "count": 141
+      },
+      {
+        "key": "https://openalex.org/countries/RU",
+        "key_display_name": "Russia",
+        "count": 140
+      },
+      {
+        "key": "https://openalex.org/countries/AT",
+        "key_display_name": "Austria",
+        "count": 138
+      },
+      {
+        "key": "https://openalex.org/countries/IE",
+        "key_display_name": "Ireland",
+        "count": 137
+      },
+      {
+        "key": "https://openalex.org/countries/ZA",
+        "key_display_name": "South Africa",
+        "count": 135
+      }
+    ]
+  },
+  "pillar5_geography_equity": {
+    "health_has_recipient_country": [
+      {
+        "key": "false",
+        "key_display_name": "false",
+        "count": 2027748
+      },
+      {
+        "key": "true",
+        "key_display_name": "true",
+        "count": 125252
+      }
+    ],
+    "health_recipient_country_basis": [
+      {
+        "key": "organisation_location",
+        "key_display_name": "organisation_location",
+        "count": 87620
+      },
+      {
+        "key": "place_of_performance",
+        "key_display_name": "place_of_performance",
+        "count": 36850
+      },
+      {
+        "key": "funder_reported",
+        "key_display_name": "funder_reported",
+        "count": 782
+      }
+    ],
+    "health_recipient_continent": [
+      {
+        "key": "Q46",
+        "key_display_name": "Europe",
+        "count": 71818
+      },
+      {
+        "key": "Q49",
+        "key_display_name": "North America",
+        "count": 42759
+      },
+      {
+        "key": "Q15",
+        "key_display_name": "Africa",
+        "count": 7967
+      },
+      {
+        "key": "Q48",
+        "key_display_name": "Asia",
+        "count": 5350
+      },
+      {
+        "key": "Q55643",
+        "key_display_name": "Oceania",
+        "count": 830
+      },
+      {
+        "key": "Q18",
+        "key_display_name": "South America",
+        "count": 735
+      }
+    ],
+    "health_recipient_country_top35": [
+      {
+        "key": "https://openalex.org/countries/GB",
+        "key_display_name": "United Kingdom",
+        "count": 44997
+      },
+      {
+        "key": "https://openalex.org/countries/US",
+        "key_display_name": "United States",
+        "count": 41428
+      },
+      {
+        "key": "https://openalex.org/countries/CH",
+        "key_display_name": "Switzerland",
+        "count": 16053
+      },
+      {
+        "key": "https://openalex.org/countries/DE",
+        "key_display_name": "Germany",
+        "count": 4602
+      },
+      {
+        "key": "https://openalex.org/countries/FR",
+        "key_display_name": "France",
+        "count": 3759
+      },
+      {
+        "key": "https://openalex.org/countries/NL",
+        "key_display_name": "Netherlands",
+        "count": 3631
+      },
+      {
+        "key": "https://openalex.org/countries/ES",
+        "key_display_name": "Spain",
+        "count": 3502
+      },
+      {
+        "key": "https://openalex.org/countries/IT",
+        "key_display_name": "Italy",
+        "count": 3203
+      },
+      {
+        "key": "https://openalex.org/countries/BE",
+        "key_display_name": "Belgium",
+        "count": 2349
+      },
+      {
+        "key": "https://openalex.org/countries/SE",
+        "key_display_name": "Sweden",
+        "count": 1901
+      },
+      {
+        "key": "https://openalex.org/countries/DK",
+        "key_display_name": "Denmark",
+        "count": 1525
+      },
+      {
+        "key": "https://openalex.org/countries/ZA",
+        "key_display_name": "South Africa",
+        "count": 1408
+      },
+      {
+        "key": "https://openalex.org/countries/IE",
+        "key_display_name": "Ireland",
+        "count": 1404
+      },
+      {
+        "key": "https://openalex.org/countries/AT",
+        "key_display_name": "Austria",
+        "count": 1215
+      },
+      {
+        "key": "https://openalex.org/countries/KE",
+        "key_display_name": "Kenya",
+        "count": 1083
+      },
+      {
+        "key": "https://openalex.org/countries/PT",
+        "key_display_name": "Portugal",
+        "count": 1021
+      },
+      {
+        "key": "https://openalex.org/countries/IN",
+        "key_display_name": "India",
+        "count": 1014
+      },
+      {
+        "key": "https://openalex.org/countries/IL",
+        "key_display_name": "Israel",
+        "count": 999
+      },
+      {
+        "key": "https://openalex.org/countries/GR",
+        "key_display_name": "Greece",
+        "count": 964
+      },
+      {
+        "key": "https://openalex.org/countries/FI",
+        "key_display_name": "Finland",
+        "count": 940
+      },
+      {
+        "key": "https://openalex.org/countries/NO",
+        "key_display_name": "Norway",
+        "count": 855
+      },
+      {
+        "key": "https://openalex.org/countries/CA",
+        "key_display_name": "Canada",
+        "count": 751
+      },
+      {
+        "key": "https://openalex.org/countries/PL",
+        "key_display_name": "Poland",
+        "count": 702
+      },
+      {
+        "key": "https://openalex.org/countries/AU",
+        "key_display_name": "Australia",
+        "count": 695
+      },
+      {
+        "key": "https://openalex.org/countries/UG",
+        "key_display_name": "Uganda",
+        "count": 669
+      },
+      {
+        "key": "https://openalex.org/countries/NG",
+        "key_display_name": "Nigeria",
+        "count": 658
+      },
+      {
+        "key": "https://openalex.org/countries/ET",
+        "key_display_name": "Ethiopia",
+        "count": 596
+      },
+      {
+        "key": "https://openalex.org/countries/CZ",
+        "key_display_name": "Czechia",
+        "count": 517
+      },
+      {
+        "key": "https://openalex.org/countries/TZ",
+        "key_display_name": "Tanzania",
+        "count": 497
+      },
+      {
+        "key": "https://openalex.org/countries/HU",
+        "key_display_name": "Hungary",
+        "count": 474
+      },
+      {
+        "key": "https://openalex.org/countries/CN",
+        "key_display_name": "China",
+        "count": 426
+      },
+      {
+        "key": "https://openalex.org/countries/MW",
+        "key_display_name": "Malawi",
+        "count": 362
+      },
+      {
+        "key": "https://openalex.org/countries/PK",
+        "key_display_name": "Pakistan",
+        "count": 341
+      },
+      {
+        "key": "https://openalex.org/countries/RO",
+        "key_display_name": "Romania",
+        "count": 341
+      },
+      {
+        "key": "https://openalex.org/countries/TR",
+        "key_display_name": "Turkey",
+        "count": 325
+      }
+    ],
+    "health_inst_awarded_continent": [
+      {
+        "key": "Q49",
+        "key_display_name": "North America",
+        "count": 888758
+      },
+      {
+        "key": "Q48",
+        "key_display_name": "Asia",
+        "count": 487078
+      },
+      {
+        "key": "Q46",
+        "key_display_name": "Europe",
+        "count": 267714
+      },
+      {
+        "key": "Q18",
+        "key_display_name": "South America",
+        "count": 45865
+      },
+      {
+        "key": "Q55643",
+        "key_display_name": "Oceania",
+        "count": 33750
+      },
+      {
+        "key": "Q15",
+        "key_display_name": "Africa",
+        "count": 8266
+      }
+    ],
+    "health_inst_awarded_country_top35": [
+      {
+        "key": "https://openalex.org/countries/US",
+        "key_display_name": "United States",
+        "count": 756386
+      },
+      {
+        "key": "https://openalex.org/countries/JP",
+        "key_display_name": "Japan",
+        "count": 390758
+      },
+      {
+        "key": "https://openalex.org/countries/CA",
+        "key_display_name": "Canada",
+        "count": 129919
+      },
+      {
+        "key": "https://openalex.org/countries/GB",
+        "key_display_name": "United Kingdom",
+        "count": 70504
+      },
+      {
+        "key": "https://openalex.org/countries/CN",
+        "key_display_name": "China",
+        "count": 62330
+      },
+      {
+        "key": "https://openalex.org/countries/BR",
+        "key_display_name": "Brazil",
+        "count": 36899
+      },
+      {
+        "key": "https://openalex.org/countries/DE",
+        "key_display_name": "Germany",
+        "count": 33599
+      },
+      {
+        "key": "https://openalex.org/countries/AU",
+        "key_display_name": "Australia",
+        "count": 30752
+      },
+      {
+        "key": "https://openalex.org/countries/ES",
+        "key_display_name": "Spain",
+        "count": 18711
+      },
+      {
+        "key": "https://openalex.org/countries/NL",
+        "key_display_name": "Netherlands",
+        "count": 16897
+      },
+      {
+        "key": "https://openalex.org/countries/CH",
+        "key_display_name": "Switzerland",
+        "count": 16422
+      },
+      {
+        "key": "https://openalex.org/countries/SE",
+        "key_display_name": "Sweden",
+        "count": 15367
+      },
+      {
+        "key": "https://openalex.org/countries/FR",
+        "key_display_name": "France",
+        "count": 14568
+      },
+      {
+        "key": "https://openalex.org/countries/PT",
+        "key_display_name": "Portugal",
+        "count": 12643
+      },
+      {
+        "key": "https://openalex.org/countries/BE",
+        "key_display_name": "Belgium",
+        "count": 12039
+      },
+      {
+        "key": "https://openalex.org/countries/TW",
+        "key_display_name": "Taiwan",
+        "count": 11127
+      },
+      {
+        "key": "https://openalex.org/countries/PL",
+        "key_display_name": "Poland",
+        "count": 9523
+      },
+      {
+        "key": "https://openalex.org/countries/IT",
+        "key_display_name": "Italy",
+        "count": 7945
+      },
+      {
+        "key": "https://openalex.org/countries/HK",
+        "key_display_name": "Hong Kong",
+        "count": 7870
+      },
+      {
+        "key": "https://openalex.org/countries/CL",
+        "key_display_name": "Chile",
+        "count": 7351
+      },
+      {
+        "key": "https://openalex.org/countries/NO",
+        "key_display_name": "Norway",
+        "count": 6771
+      },
+      {
+        "key": "https://openalex.org/countries/DK",
+        "key_display_name": "Denmark",
+        "count": 6063
+      },
+      {
+        "key": "https://openalex.org/countries/IE",
+        "key_display_name": "Ireland",
+        "count": 5520
+      },
+      {
+        "key": "https://openalex.org/countries/CZ",
+        "key_display_name": "Czechia",
+        "count": 5103
+      },
+      {
+        "key": "https://openalex.org/countries/AT",
+        "key_display_name": "Austria",
+        "count": 4541
+      },
+      {
+        "key": "https://openalex.org/countries/TR",
+        "key_display_name": "Turkey",
+        "count": 4486
+      },
+      {
+        "key": "https://openalex.org/countries/IL",
+        "key_display_name": "Israel",
+        "count": 3886
+      },
+      {
+        "key": "https://openalex.org/countries/SK",
+        "key_display_name": "Slovakia",
+        "count": 2944
+      },
+      {
+        "key": "https://openalex.org/countries/IN",
+        "key_display_name": "India",
+        "count": 2557
+      },
+      {
+        "key": "https://openalex.org/countries/NZ",
+        "key_display_name": "New Zealand",
+        "count": 2315
+      },
+      {
+        "key": "https://openalex.org/countries/RU",
+        "key_display_name": "Russia",
+        "count": 2142
+      },
+      {
+        "key": "https://openalex.org/countries/ZA",
+        "key_display_name": "South Africa",
+        "count": 2054
+      },
+      {
+        "key": "https://openalex.org/countries/PR",
+        "key_display_name": "Puerto Rico",
+        "count": 1987
+      },
+      {
+        "key": "https://openalex.org/countries/SI",
+        "key_display_name": "Slovenia",
+        "count": 1853
+      },
+      {
+        "key": "https://openalex.org/countries/FI",
+        "key_display_name": "Finland",
+        "count": 1638
+      }
+    ],
+    "health_inst_awarded_country_null": 423798,
+    "health_inst_present_but_recipient_country_false": 1661478,
+    "health_recipient_country_true_but_inst_null": 57528,
+    "health_funder_country_top35": [],
+    "health_funder_country_with_amount_top35": [],
+    "works_health_by_continent": [
+      {
+        "key": "Q46",
+        "key_display_name": "Europe",
+        "count": 14454288
+      },
+      {
+        "key": "Q49",
+        "key_display_name": "North America",
+        "count": 13685685
+      },
+      {
+        "key": "Q48",
+        "key_display_name": "Asia",
+        "count": 13574261
+      },
+      {
+        "key": "Q18",
+        "key_display_name": "South America",
+        "count": 2207805
+      },
+      {
+        "key": "Q55643",
+        "key_display_name": "Oceania",
+        "count": 1393004
+      },
+      {
+        "key": "Q15",
+        "key_display_name": "Africa",
+        "count": 1389175
+      }
+    ],
+    "works_health_with_awards_by_continent": [
+      {
+        "key": "Q49",
+        "key_display_name": "North America",
+        "count": 2931109
+      },
+      {
+        "key": "Q48",
+        "key_display_name": "Asia",
+        "count": 2242449
+      },
+      {
+        "key": "Q46",
+        "key_display_name": "Europe",
+        "count": 1659287
+      },
+      {
+        "key": "Q18",
+        "key_display_name": "South America",
+        "count": 217676
+      },
+      {
+        "key": "Q55643",
+        "key_display_name": "Oceania",
+        "count": 216954
+      },
+      {
+        "key": "Q15",
+        "key_display_name": "Africa",
+        "count": 144654
+      }
+    ],
+    "health_inst_cont_africa_with_amount": 7561,
+    "health_inst_cont_south_america_with_amount": 14536,
+    "health_inst_cont_asia_with_amount": 454341,
+    "health_inst_cont_europe_with_amount": 205354,
+    "health_inst_cont_north_america_with_amount": 649258,
+    "health_inst_cont_oceania_with_amount": 32450
+  },
+  "pillar6_temporal_and_qa": {
+    "health_awards_by_start_year": [
+      {
+        "key": "2020",
+        "key_display_name": "2020",
+        "count": 90297
+      },
+      {
+        "key": "2022",
+        "key_display_name": "2022",
+        "count": 85865
+      },
+      {
+        "key": "2023",
+        "key_display_name": "2023",
+        "count": 85368
+      },
+      {
+        "key": "2021",
+        "key_display_name": "2021",
+        "count": 82963
+      },
+      {
+        "key": "2024",
+        "key_display_name": "2024",
+        "count": 80752
+      },
+      {
+        "key": "2019",
+        "key_display_name": "2019",
+        "count": 79280
+      },
+      {
+        "key": "2018",
+        "key_display_name": "2018",
+        "count": 76480
+      },
+      {
+        "key": "2017",
+        "key_display_name": "2017",
+        "count": 71416
+      },
+      {
+        "key": "2016",
+        "key_display_name": "2016",
+        "count": 70579
+      },
+      {
+        "key": "2025",
+        "key_display_name": "2025",
+        "count": 68547
+      },
+      {
+        "key": "2015",
+        "key_display_name": "2015",
+        "count": 67989
+      },
+      {
+        "key": "2014",
+        "key_display_name": "2014",
+        "count": 67324
+      },
+      {
+        "key": "2010",
+        "key_display_name": "2010",
+        "count": 61847
+      },
+      {
+        "key": "2011",
+        "key_display_name": "2011",
+        "count": 61142
+      },
+      {
+        "key": "2012",
+        "key_display_name": "2012",
+        "count": 59186
+      },
+      {
+        "key": "2013",
+        "key_display_name": "2013",
+        "count": 57870
+      },
+      {
+        "key": "2026",
+        "key_display_name": "2026",
+        "count": 54472
+      },
+      {
+        "key": "2027",
+        "key_display_name": "2027",
+        "count": 763
+      }
+    ],
+    "health_awards_with_amount_by_start_year": [
+      {
+        "key": "2020",
+        "key_display_name": "2020",
+        "count": 76482
+      },
+      {
+        "key": "2023",
+        "key_display_name": "2023",
+        "count": 73772
+      },
+      {
+        "key": "2022",
+        "key_display_name": "2022",
+        "count": 71907
+      },
+      {
+        "key": "2024",
+        "key_display_name": "2024",
+        "count": 70667
+      },
+      {
+        "key": "2021",
+        "key_display_name": "2021",
+        "count": 70011
+      },
+      {
+        "key": "2019",
+        "key_display_name": "2019",
+        "count": 67133
+      },
+      {
+        "key": "2018",
+        "key_display_name": "2018",
+        "count": 65274
+      },
+      {
+        "key": "2016",
+        "key_display_name": "2016",
+        "count": 61030
+      },
+      {
+        "key": "2017",
+        "key_display_name": "2017",
+        "count": 60890
+      },
+      {
+        "key": "2015",
+        "key_display_name": "2015",
+        "count": 58592
+      },
+      {
+        "key": "2025",
+        "key_display_name": "2025",
+        "count": 58276
+      },
+      {
+        "key": "2014",
+        "key_display_name": "2014",
+        "count": 56651
+      },
+      {
+        "key": "2012",
+        "key_display_name": "2012",
+        "count": 48532
+      },
+      {
+        "key": "2013",
+        "key_display_name": "2013",
+        "count": 48111
+      },
+      {
+        "key": "2011",
+        "key_display_name": "2011",
+        "count": 47922
+      },
+      {
+        "key": "2010",
+        "key_display_name": "2010",
+        "count": 46390
+      },
+      {
+        "key": "2026",
+        "key_display_name": "2026",
+        "count": 44025
+      },
+      {
+        "key": "2027",
+        "key_display_name": "2027",
+        "count": 588
+      }
+    ],
+    "works_health_by_year": [
+      {
+        "key": "2026",
+        "key_display_name": "2026",
+        "count": 3636728
+      },
+      {
+        "key": "2025",
+        "key_display_name": "2025",
+        "count": 3154073
+      },
+      {
+        "key": "2024",
+        "key_display_name": "2024",
+        "count": 2735646
+      },
+      {
+        "key": "2020",
+        "key_display_name": "2020",
+        "count": 2642436
+      },
+      {
+        "key": "2023",
+        "key_display_name": "2023",
+        "count": 2621829
+      },
+      {
+        "key": "2021",
+        "key_display_name": "2021",
+        "count": 2553484
+      },
+      {
+        "key": "2022",
+        "key_display_name": "2022",
+        "count": 2448413
+      },
+      {
+        "key": "2019",
+        "key_display_name": "2019",
+        "count": 2437207
+      },
+      {
+        "key": "2018",
+        "key_display_name": "2018",
+        "count": 2322951
+      },
+      {
+        "key": "2017",
+        "key_display_name": "2017",
+        "count": 2304050
+      },
+      {
+        "key": "2016",
+        "key_display_name": "2016",
+        "count": 2265367
+      },
+      {
+        "key": "2015",
+        "key_display_name": "2015",
+        "count": 2237477
+      }
+    ],
+    "works_health_with_awards_by_year": [
+      {
+        "key": "2025",
+        "key_display_name": "2025",
+        "count": 466534
+      },
+      {
+        "key": "2026",
+        "key_display_name": "2026",
+        "count": 459536
+      },
+      {
+        "key": "2024",
+        "key_display_name": "2024",
+        "count": 420322
+      },
+      {
+        "key": "2022",
+        "key_display_name": "2022",
+        "count": 416077
+      },
+      {
+        "key": "2021",
+        "key_display_name": "2021",
+        "count": 403896
+      },
+      {
+        "key": "2023",
+        "key_display_name": "2023",
+        "count": 403667
+      },
+      {
+        "key": "2020",
+        "key_display_name": "2020",
+        "count": 369989
+      },
+      {
+        "key": "2019",
+        "key_display_name": "2019",
+        "count": 311434
+      },
+      {
+        "key": "2018",
+        "key_display_name": "2018",
+        "count": 278518
+      },
+      {
+        "key": "2017",
+        "key_display_name": "2017",
+        "count": 253763
+      },
+      {
+        "key": "2016",
+        "key_display_name": "2016",
+        "count": 230698
+      },
+      {
+        "key": "2015",
+        "key_display_name": "2015",
+        "count": 211314
+      }
+    ],
+    "qa_sample_amount_gt0_usd_null": [
+      {
+        "id": "https://openalex.org/G3464653562",
+        "display_name": "BioPump - Biodegradable MEMS implants for heart failure recovery",
+        "funder_award_id": "22170",
+        "funder_id": "https://openalex.org/F4320321800",
+        "funder_name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek",
+        "funder_ror": "https://ror.org/04jsz6e67",
+        "provenance": "nwopen",
+        "amount": 849943.0,
+        "currency": "EUR",
+        "amount_usd": null,
+        "amount_usd_basis": null,
+        "start_year": 2027,
+        "end_year": null,
+        "funding_type": "fellowship",
+        "research_scope": {
+          "is_research": true,
+          "basis": "funder_default",
+          "tier": 1
+        },
+        "funded_outputs_count": 1,
+        "sub_awards_count": 0,
+        "parent_awards_count": 0,
+        "recipient_countries": [],
+        "institution_awarded_countries": [
+          "NL"
+        ],
+        "primary_topic": {
+          "id": "https://openalex.org/T10675",
+          "name": "Mechanical Circulatory Support Devices",
+          "score": 0.9771,
+          "field": "Medicine",
+          "domain": "Health Sciences"
+        },
+        "health_topics": [
+          {
+            "id": "https://openalex.org/T10675",
+            "name": "Mechanical Circulatory Support Devices",
+            "score": 0.9771,
+            "field": "Medicine"
+          },
+          {
+            "id": "https://openalex.org/T12264",
+            "name": "Tissue Engineering and Regenerative Medicine",
+            "score": 0.0119,
+            "field": "Medicine"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/G3695951660",
+        "display_name": "Predicting immunotherapy response in melanoma and non-small cell lung cancer patients using an extracellular vesicle-derived miRNA signature and a non-invasive CRISPR-based detection assay.",
+        "funder_award_id": "101270424",
+        "funder_id": "https://openalex.org/F4320338438",
+        "funder_name": "HORIZON EUROPE Marie Sklodowska-Curie Actions",
+        "funder_ror": null,
+        "provenance": "cordis",
+        "amount": 242260.56,
+        "currency": "EUR",
+        "amount_usd": null,
+        "amount_usd_basis": null,
+        "start_year": 2027,
+        "end_year": 2029,
+        "funding_type": "fellowship",
+        "research_scope": {
+          "is_research": true,
+          "basis": "funder_default",
+          "tier": 1
+        },
+        "funded_outputs_count": 1,
+        "sub_awards_count": 0,
+        "parent_awards_count": 0,
+        "recipient_countries": [
+          {
+            "country_code": "FR",
+            "share": 1.0,
+            "amount_usd": null,
+            "basis": "organisation_location"
+          }
+        ],
+        "institution_awarded_countries": [
+          "FR"
+        ],
+        "primary_topic": {
+          "id": "https://openalex.org/T10773",
+          "name": "Extracellular vesicles in disease",
+          "score": 0.9873,
+          "field": "Biochemistry, Genetics and Molecular Biology",
+          "domain": "Life Sciences"
+        },
+        "health_topics": [
+          {
+            "id": "https://openalex.org/T10158",
+            "name": "Cancer Immunotherapy and Biomarkers",
+            "score": 0.0059,
+            "field": "Medicine"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/G3868590456",
+        "display_name": "Topology for understanding the paired nature of cardiac arrhythmia",
+        "funder_award_id": "101228783",
+        "funder_id": "https://openalex.org/F4320338453",
+        "funder_name": "HORIZON EUROPE European Research Council",
+        "funder_ror": null,
+        "provenance": "erc",
+        "amount": 2000000.0,
+        "currency": "EUR",
+        "amount_usd": null,
+        "amount_usd_basis": null,
+        "start_year": 2027,
+        "end_year": 2031,
+        "funding_type": "research",
+        "research_scope": {
+          "is_research": true,
+          "basis": "funder_default",
+          "tier": 1
+        },
+        "funded_outputs_count": 1,
+        "sub_awards_count": 0,
+        "parent_awards_count": 0,
+        "recipient_countries": [
+          {
+            "country_code": "BE",
+            "share": 1.0,
+            "amount_usd": null,
+            "basis": "organisation_location"
+          }
+        ],
+        "institution_awarded_countries": [
+          "BE"
+        ],
+        "primary_topic": {
+          "id": "https://openalex.org/T10217",
+          "name": "Cardiac electrophysiology and arrhythmias",
+          "score": 0.5313,
+          "field": "Medicine",
+          "domain": "Health Sciences"
+        },
+        "health_topics": [
+          {
+            "id": "https://openalex.org/T10217",
+            "name": "Cardiac electrophysiology and arrhythmias",
+            "score": 0.5313,
+            "field": "Medicine"
+          },
+          {
+            "id": "https://openalex.org/T11217",
+            "name": "Cardiac Arrhythmias and Treatments",
+            "score": 0.4612,
+            "field": "Medicine"
+          },
+          {
+            "id": "https://openalex.org/T10745",
+            "name": "Heart Rate Variability and Autonomic Control",
+            "score": 0.0012,
+            "field": "Medicine"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/G5438275610",
+        "display_name": "Defying Time: Strategies for Heart Ageing Prevention",
+        "funder_award_id": "AST3798825",
+        "funder_id": "https://openalex.org/F4320321181",
+        "funder_name": "Austrian Science Fund",
+        "funder_ror": "https://ror.org/013tf3c58",
+        "provenance": "fwf_open_api",
+        "amount": 1000000.0,
+        "currency": "EUR",
+        "amount_usd": null,
+        "amount_usd_basis": null,
+        "start_year": 2027,
+        "end_year": 2032,
+        "funding_type": "fellowship",
+        "research_scope": {
+          "is_research": true,
+          "basis": "funder_default",
+          "tier": 1
+        },
+        "funded_outputs_count": 1,
+        "sub_awards_count": 0,
+        "parent_awards_count": 0,
+        "recipient_countries": [],
+        "institution_awarded_countries": [
+          "AT"
+        ],
+        "primary_topic": {
+          "id": "https://openalex.org/T13522",
+          "name": "Cardiovascular Health and Risk Factors",
+          "score": 0.467,
+          "field": "Medicine",
+          "domain": "Health Sciences"
+        },
+        "health_topics": [
+          {
+            "id": "https://openalex.org/T13522",
+            "name": "Cardiovascular Health and Risk Factors",
+            "score": 0.467,
+            "field": "Medicine"
+          },
+          {
+            "id": "https://openalex.org/T10924",
+            "name": "Cardiovascular Health and Disease Prevention",
+            "score": 0.3025,
+            "field": "Medicine"
+          },
+          {
+            "id": "https://openalex.org/T10821",
+            "name": "Cardiovascular Function and Risk Factors",
+            "score": 0.0396,
+            "field": "Medicine"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/G1006679791",
+        "display_name": "The Costs of Self-Reliance? Unmet Care Needs and Socioeconomic Inequality in Long-Term Care",
+        "funder_award_id": "406.XS.25.03.052",
+        "funder_id": "https://openalex.org/F4320321800",
+        "funder_name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek",
+        "funder_ror": "https://ror.org/04jsz6e67",
+        "provenance": "nwopen",
+        "amount": 50000.0,
+        "currency": "EUR",
+        "amount_usd": null,
+        "amount_usd_basis": null,
+        "start_year": 2027,
+        "end_year": null,
+        "funding_type": "grant",
+        "research_scope": {
+          "is_research": true,
+          "basis": "funder_default",
+          "tier": 1
+        },
+        "funded_outputs_count": 0,
+        "sub_awards_count": 0,
+        "parent_awards_count": 0,
+        "recipient_countries": [],
+        "institution_awarded_countries": [
+          "NL"
+        ],
+        "primary_topic": {
+          "id": "https://openalex.org/T11376",
+          "name": "Geriatric Care and Nursing Homes",
+          "score": 0.7007,
+          "field": "Medicine",
+          "domain": "Health Sciences"
+        },
+        "health_topics": [
+          {
+            "id": "https://openalex.org/T11376",
+            "name": "Geriatric Care and Nursing Homes",
+            "score": 0.7007,
+            "field": "Medicine"
+          }
+        ]
+      }
+    ],
+    "qa_amount_gt0_usd_null_by_currency": [
+      {
+        "key": "EUR",
+        "key_display_name": "Euro",
+        "count": 7486
+      },
+      {
+        "key": "AUD",
+        "key_display_name": "Australian Dollar",
+        "count": 5226
+      },
+      {
+        "key": "PLN",
+        "key_display_name": "Zloty",
+        "count": 3572
+      },
+      {
+        "key": "CNY",
+        "key_display_name": "Yuan Renminbi",
+        "count": 1337
+      },
+      {
+        "key": "CAD",
+        "key_display_name": "Canadian Dollar",
+        "count": 986
+      },
+      {
+        "key": "GBP",
+        "key_display_name": "Pound Sterling",
+        "count": 969
+      },
+      {
+        "key": "SEK",
+        "key_display_name": "Swedish Krona",
+        "count": 60
+      },
+      {
+        "key": "HKD",
+        "key_display_name": "Hong Kong Dollar",
+        "count": 39
+      },
+      {
+        "key": "UYU",
+        "key_display_name": "Peso Uruguayo",
+        "count": 38
+      },
+      {
+        "key": "CHF",
+        "key_display_name": "Swiss Franc",
+        "count": 2
+      },
+      {
+        "key": "TZS",
+        "key_display_name": "Tanzanian Shilling",
+        "count": 2
+      },
+      {
+        "key": "SAR",
+        "key_display_name": "Saudi Riyal",
+        "count": 1
+      },
+      {
+        "key": "UAH",
+        "key_display_name": "Hryvnia",
+        "count": 1
+      }
+    ],
+    "qa_amount_gt0_usd_null_by_year": [
+      {
+        "key": "1997",
+        "key_display_name": "1997",
+        "count": 580
+      },
+      {
+        "key": "1998",
+        "key_display_name": "1998",
+        "count": 567
+      },
+      {
+        "key": "2027",
+        "key_display_name": "2027",
+        "count": 522
+      },
+      {
+        "key": "1996",
+        "key_display_name": "1996",
+        "count": 494
+      },
+      {
+        "key": "1995",
+        "key_display_name": "1995",
+        "count": 474
+      },
+      {
+        "key": "1994",
+        "key_display_name": "1994",
+        "count": 442
+      },
+      {
+        "key": "1991",
+        "key_display_name": "1991",
+        "count": 280
+      },
+      {
+        "key": "1993",
+        "key_display_name": "1993",
+        "count": 265
+      },
+      {
+        "key": "1979",
+        "key_display_name": "1979",
+        "count": 233
+      },
+      {
+        "key": "1990",
+        "key_display_name": "1990",
+        "count": 232
+      },
+      {
+        "key": "1987",
+        "key_display_name": "1987",
+        "count": 217
+      },
+      {
+        "key": "1992",
+        "key_display_name": "1992",
+        "count": 214
+      },
+      {
+        "key": "1982",
+        "key_display_name": "1982",
+        "count": 212
+      },
+      {
+        "key": "1988",
+        "key_display_name": "1988",
+        "count": 207
+      },
+      {
+        "key": "1989",
+        "key_display_name": "1989",
+        "count": 197
+      }
+    ],
+    "qa_sample_non_research_in_health": [
+      {
+        "id": "https://openalex.org/G1009519127",
+        "display_name": "Van sociaal isolement naar actieve participatie: Inclusieve en digitale empowerment voor volwassenen met minder kansen",
+        "funder_award_id": "2026-1-NL01-KA122-ADU-000446386",
+        "funder_id": "https://openalex.org/F4320335551",
+        "funder_name": "Erasmus+",
+        "funder_ror": "https://ror.org/01v2m4n16",
+        "provenance": "erasmus_plus",
+        "amount": 44370.0,
+        "currency": "EUR",
+        "amount_usd": 51451.45,
+        "amount_usd_basis": "daily_rate",
+        "start_year": 2026,
+        "end_year": 2027,
+        "funding_type": "grant",
+        "research_scope": {
+          "is_research": false,
+          "basis": "programme_rule",
+          "tier": null
+        },
+        "funded_outputs_count": 0,
+        "sub_awards_count": 0,
+        "parent_awards_count": 0,
+        "recipient_countries": [],
+        "institution_awarded_countries": [],
+        "primary_topic": {
+          "id": "https://openalex.org/T13624",
+          "name": "Social Sciences and Policies",
+          "score": 0.2314,
+          "field": "Social Sciences",
+          "domain": "Social Sciences"
+        },
+        "health_topics": [
+          {
+            "id": "https://openalex.org/T11977",
+            "name": "Technology Use by Older Adults",
+            "score": 0.0552,
+            "field": "Medicine"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/G1046748328",
+        "display_name": "Strengthening Youth Basketball Coaching through Play-Based and Motor-Focused Methods",
+        "funder_award_id": "2026-1-DK01-KA182-SPO-000389452",
+        "funder_id": "https://openalex.org/F4320335551",
+        "funder_name": "Erasmus+",
+        "funder_ror": "https://ror.org/01v2m4n16",
+        "provenance": "erasmus_plus",
+        "amount": 18430.0,
+        "currency": "EUR",
+        "amount_usd": 21166.86,
+        "amount_usd_basis": "daily_rate",
+        "start_year": 2026,
+        "end_year": 2027,
+        "funding_type": "grant",
+        "research_scope": {
+          "is_research": false,
+          "basis": "programme_rule",
+          "tier": null
+        },
+        "funded_outputs_count": 0,
+        "sub_awards_count": 0,
+        "parent_awards_count": 0,
+        "recipient_countries": [],
+        "institution_awarded_countries": [],
+        "primary_topic": {
+          "id": "https://openalex.org/T10813",
+          "name": "Sport Psychology and Performance",
+          "score": 0.4172,
+          "field": "Psychology",
+          "domain": "Social Sciences"
+        },
+        "health_topics": [
+          {
+            "id": "https://openalex.org/T13224",
+            "name": "Sports and Physical Education Research",
+            "score": 0.1321,
+            "field": "Health Professions"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/G1069900598",
+        "display_name": "Kobudo a Para karate: inovatívne zručnosti trénerov karate na Slovensku",
+        "funder_award_id": "2025-2-SK02-KA182-SPO-000378717",
+        "funder_id": "https://openalex.org/F4320335551",
+        "funder_name": "Erasmus+",
+        "funder_ror": "https://ror.org/01v2m4n16",
+        "provenance": "erasmus_plus",
+        "amount": 40130.0,
+        "currency": "EUR",
+        "amount_usd": 46960.13,
+        "amount_usd_basis": "daily_rate",
+        "start_year": 2026,
+        "end_year": 2027,
+        "funding_type": "grant",
+        "research_scope": {
+          "is_research": false,
+          "basis": "programme_rule",
+          "tier": null
+        },
+        "funded_outputs_count": 0,
+        "sub_awards_count": 0,
+        "parent_awards_count": 0,
+        "recipient_countries": [],
+        "institution_awarded_countries": [],
+        "primary_topic": {
+          "id": "https://openalex.org/T13730",
+          "name": "Martial Arts: Techniques, Psychology, and Education",
+          "score": 1.0,
+          "field": "Social Sciences",
+          "domain": "Social Sciences"
+        },
+        "health_topics": [
+          {
+            "id": "https://openalex.org/T13224",
+            "name": "Sports and Physical Education Research",
+            "score": 0.0,
+            "field": "Health Professions"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/G1080471307",
+        "display_name": "\"The Community gave me back my Life\" - providing staff working in drug rehabilitation an enhanced understanding of the Therapeutic Community Model",
+        "funder_award_id": "2026-1-MT01-KA122-ADU-000443743",
+        "funder_id": "https://openalex.org/F4320335551",
+        "funder_name": "Erasmus+",
+        "funder_ror": "https://ror.org/01v2m4n16",
+        "provenance": "erasmus_plus",
+        "amount": 42139.0,
+        "currency": "EUR",
+        "amount_usd": 49066.65,
+        "amount_usd_basis": "daily_rate",
+        "start_year": 2026,
+        "end_year": 2027,
+        "funding_type": "grant",
+        "research_scope": {
+          "is_research": false,
+          "basis": "programme_rule",
+          "tier": null
+        },
+        "funded_outputs_count": 0,
+        "sub_awards_count": 0,
+        "parent_awards_count": 0,
+        "recipient_countries": [],
+        "institution_awarded_countries": [],
+        "primary_topic": {
+          "id": "https://openalex.org/T10043",
+          "name": "Substance Abuse Treatment and Outcomes",
+          "score": 0.9917,
+          "field": "Medicine",
+          "domain": "Health Sciences"
+        },
+        "health_topics": [
+          {
+            "id": "https://openalex.org/T10043",
+            "name": "Substance Abuse Treatment and Outcomes",
+            "score": 0.9917,
+            "field": "Medicine"
+          },
+          {
+            "id": "https://openalex.org/T10576",
+            "name": "Opioid Use Disorder Treatment",
+            "score": 0.0019,
+            "field": "Medicine"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/G1106135186",
+        "display_name": "Primary Care Training and Enhancement -- Residency Training in Street Medicine (T35)",
+        "funder_award_id": "T35HP55548",
+        "funder_id": "https://openalex.org/F4320332175",
+        "funder_name": "Health Resources and Services Administration",
+        "funder_ror": "https://ror.org/0121dpf30",
+        "provenance": "hrsa_data_warehouse",
+        "amount": 249085.0,
+        "currency": "USD",
+        "amount_usd": 249085.0,
+        "amount_usd_basis": "usd_native",
+        "start_year": 2026,
+        "end_year": 2031,
+        "funding_type": "training",
+        "research_scope": {
+          "is_research": false,
+          "basis": "funder_default",
+          "tier": null
+        },
+        "funded_outputs_count": 0,
+        "sub_awards_count": 0,
+        "parent_awards_count": 0,
+        "recipient_countries": [],
+        "institution_awarded_countries": [],
+        "primary_topic": {
+          "id": "https://openalex.org/T10254",
+          "name": "Innovations in Medical Education",
+          "score": 0.446,
+          "field": "Social Sciences",
+          "domain": "Social Sciences"
+        },
+        "health_topics": [
+          {
+            "id": "https://openalex.org/T14354",
+            "name": "Emergency Medicine Education and Research",
+            "score": 0.4016,
+            "field": "Medicine"
+          }
+        ]
+      }
+    ],
+    "qa_non_research_in_health_by_provenance": [
+      {
+        "key": "nih_exporter",
+        "key_display_name": "nih_exporter",
+        "count": 33135
+      },
+      {
+        "key": "hrsa_data_warehouse",
+        "key_display_name": "hrsa_data_warehouse",
+        "count": 23550
+      },
+      {
+        "key": "usaspending_usda",
+        "key_display_name": "usaspending_usda",
+        "count": 20438
+      },
+      {
+        "key": "usaspending_cdc",
+        "key_display_name": "usaspending_cdc",
+        "count": 13623
+      },
+      {
+        "key": "hhs_taggs",
+        "key_display_name": "hhs_taggs",
+        "count": 9448
+      },
+      {
+        "key": "erasmus_plus",
+        "key_display_name": "erasmus_plus",
+        "count": 8646
+      },
+      {
+        "key": "usaspending_epa",
+        "key_display_name": "usaspending_epa",
+        "count": 917
+      },
+      {
+        "key": "usaspending",
+        "key_display_name": "usaspending",
+        "count": 899
+      },
+      {
+        "key": "hilton_foundation",
+        "key_display_name": "hilton_foundation",
+        "count": 426
+      },
+      {
+        "key": "usaspending_usaid",
+        "key_display_name": "usaspending_usaid",
+        "count": 184
+      },
+      {
+        "key": "novo_nordisk_fonden_grants",
+        "key_display_name": "novo_nordisk_fonden_grants",
+        "count": 173
+      },
+      {
+        "key": "neh_open_data",
+        "key_display_name": "neh_open_data",
+        "count": 75
+      },
+      {
+        "key": "usaspending_nist",
+        "key_display_name": "usaspending_nist",
+        "count": 68
+      },
+      {
+        "key": "imls_awarded_grants",
+        "key_display_name": "imls_awarded_grants",
+        "count": 60
+      },
+      {
+        "key": "usaspending_noaa",
+        "key_display_name": "usaspending_noaa",
+        "count": 14
+      }
+    ],
+    "qa_sample_parent_with_subawards": [
+      {
+        "id": "https://openalex.org/G451542874",
+        "display_name": "The Southwest National Primate Research Center",
+        "funder_award_id": "P51RR013986",
+        "funder_id": "https://openalex.org/F4320337375",
+        "funder_name": "National Center for Research Resources",
+        "funder_ror": "https://ror.org/04pw6fb54",
+        "provenance": "nih_exporter",
+        "amount": 81738724.0,
+        "currency": "USD",
+        "amount_usd": 81738724.0,
+        "amount_usd_basis": "usd_native",
+        "start_year": 1999,
+        "end_year": 2014,
+        "funding_type": "program",
+        "research_scope": {
+          "is_research": true,
+          "basis": "programme_rule",
+          "tier": 4
+        },
+        "funded_outputs_count": 513,
+        "sub_awards_count": 1019,
+        "parent_awards_count": 0,
+        "recipient_countries": [],
+        "institution_awarded_countries": [
+          "US"
+        ],
+        "primary_topic": {
+          "id": "https://openalex.org/T12281",
+          "name": "Animal testing and alternatives",
+          "score": 0.8296,
+          "field": "Veterinary",
+          "domain": "Health Sciences"
+        },
+        "health_topics": [
+          {
+            "id": "https://openalex.org/T12281",
+            "name": "Animal testing and alternatives",
+            "score": 0.8296,
+            "field": "Veterinary"
+          },
+          {
+            "id": "https://openalex.org/T12168",
+            "name": "Health and Medical Research Impacts",
+            "score": 0.023,
+            "field": "Medicine"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/G4162380507",
+        "display_name": "Integrated Center for InVivo Microscopy",
+        "funder_award_id": "P41RR005959",
+        "funder_id": "https://openalex.org/F4320337375",
+        "funder_name": "National Center for Research Resources",
+        "funder_ror": "https://ror.org/04pw6fb54",
+        "provenance": "nih_exporter",
+        "amount": 21327004.0,
+        "currency": "USD",
+        "amount_usd": 21327004.0,
+        "amount_usd_basis": "usd_native",
+        "start_year": 1990,
+        "end_year": 2013,
+        "funding_type": "program",
+        "research_scope": {
+          "is_research": true,
+          "basis": "funder_default",
+          "tier": 1
+        },
+        "funded_outputs_count": 257,
+        "sub_awards_count": 964,
+        "parent_awards_count": 0,
+        "recipient_countries": [],
+        "institution_awarded_countries": [
+          "US"
+        ],
+        "primary_topic": {
+          "id": "https://openalex.org/T10522",
+          "name": "Medical Imaging Techniques and Applications",
+          "score": 0.3469,
+          "field": "Medicine",
+          "domain": "Health Sciences"
+        },
+        "health_topics": [
+          {
+            "id": "https://openalex.org/T10522",
+            "name": "Medical Imaging Techniques and Applications",
+            "score": 0.3469,
+            "field": "Medicine"
+          },
+          {
+            "id": "https://openalex.org/T10378",
+            "name": "Advanced MRI Techniques and Applications",
+            "score": 0.1925,
+            "field": "Medicine"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/G4167249614",
+        "display_name": "General Clinical Research Center",
+        "funder_award_id": "M01RR002635",
+        "funder_id": "https://openalex.org/F4320337375",
+        "funder_name": "National Center for Research Resources",
+        "funder_ror": "https://ror.org/04pw6fb54",
+        "provenance": "nih_exporter",
+        "amount": 91262063.0,
+        "currency": "USD",
+        "amount_usd": 91262063.0,
+        "amount_usd_basis": "usd_native",
+        "start_year": 1984,
+        "end_year": 2010,
+        "funding_type": "grant",
+        "research_scope": {
+          "is_research": true,
+          "basis": "programme_rule",
+          "tier": 4
+        },
+        "funded_outputs_count": 808,
+        "sub_awards_count": 902,
+        "parent_awards_count": 0,
+        "recipient_countries": [],
+        "institution_awarded_countries": [
+          "US"
+        ],
+        "primary_topic": {
+          "id": "https://openalex.org/T12168",
+          "name": "Health and Medical Research Impacts",
+          "score": 0.9517,
+          "field": "Medicine",
+          "domain": "Health Sciences"
+        },
+        "health_topics": [
+          {
+            "id": "https://openalex.org/T12168",
+            "name": "Health and Medical Research Impacts",
+            "score": 0.9517,
+            "field": "Medicine"
+          },
+          {
+            "id": "https://openalex.org/T10582",
+            "name": "Ethics in Clinical Research",
+            "score": 0.0141,
+            "field": "Medicine"
+          },
+          {
+            "id": "https://openalex.org/T11555",
+            "name": "Methodologies in Health Research and Practice",
+            "score": 0.0087,
+            "field": "Nursing"
+          }
+        ]
+      }
+    ],
+    "qa_sample_crossref_stubs": []
+  },
+  "api_usage": {
+    "requests": 99,
+    "total_cost_usd": 0.009899999999999996,
+    "errors": [
+      {
+        "url": "https://api.openalex.org/awards?per-page=1&filter=topics.domain.id:4,funder.country_code:null",
+        "code": 400,
+        "body": "{\"error\":\"Invalid query parameters error.\",\"message\":\"funder.country_code doesn't take 'null'. It filters by the funders' country_code; to find documents with no related funder, filter on funder.id:null.\"}\n"
+      },
+      {
+        "url": "https://api.openalex.org/awards?group_by=funder.country_code&per-page=200&filter=topics.domain.id:4",
+        "code": 400,
+        "body": "{\"error\":\"Invalid query parameters error.\",\"message\":\"Cannot group by funder.country_code: it is looked up from the related funders at query time. Group by funder.id instead.\"}\n"
+      },
+      {
+        "url": "https://api.openalex.org/awards?group_by=funder.country_code&per-page=200&filter=topics.domain.id:4,amount:>0",
+        "code": 400,
+        "body": "{\"error\":\"Invalid query parameters error.\",\"message\":\"Cannot group by funder.country_code: it is looked up from the related funders at query time. Group by funder.id instead.\"}\n"
+      }
+    ]
+  },
+  "extra_enrichment": {
+    "health_awards_funder_id_null": 3725,
+    "all_awards_funder_id_null": 14717,
+    "health_awards_top35_funder_meta": {
+      "https://openalex.org/F4320321001": {
+        "country_code": "CN",
+        "ror": "https://ror.org/01h0zpd94",
+        "awards_count": 1180478,
+        "works_count": 5440255,
+        "name": "National Natural Science Foundation of China"
+      },
+      "https://openalex.org/F4320332161": {
+        "country_code": "US",
+        "ror": "https://ror.org/01cwqze88",
+        "awards_count": 237795,
+        "works_count": 2337640,
+        "name": "National Institutes of Health"
+      },
+      "https://openalex.org/F4320306076": {
+        "country_code": "US",
+        "ror": "https://ror.org/021nxhr62",
+        "awards_count": 693452,
+        "works_count": 2254128,
+        "name": "National Science Foundation"
+      },
+      "https://openalex.org/F4320334764": {
+        "country_code": "JP",
+        "ror": "https://ror.org/00hhkn466",
+        "awards_count": 1167558,
+        "works_count": 1414439,
+        "name": "Japan Society for the Promotion of Science"
+      },
+      "https://openalex.org/F4320320879": {
+        "country_code": "DE",
+        "ror": "https://ror.org/018mejw64",
+        "awards_count": 278557,
+        "works_count": 1380206,
+        "name": "Deutsche Forschungsgemeinschaft"
+      },
+      "https://openalex.org/F4320337351": {
+        "country_code": "US",
+        "ror": "https://ror.org/040gcmg81",
+        "awards_count": 137741,
+        "works_count": 811115,
+        "name": "National Cancer Institute"
+      },
+      "https://openalex.org/F4320337338": {
+        "country_code": "US",
+        "ror": "https://ror.org/012pb6c26",
+        "awards_count": 101496,
+        "works_count": 589343,
+        "name": "National Heart, Lung, and Blood Institute"
+      },
+      "https://openalex.org/F4320334593": {
+        "country_code": "CA",
+        "ror": "https://ror.org/01h531d29",
+        "awards_count": 396637,
+        "works_count": 574639,
+        "name": "Natural Sciences and Engineering Research Council of Canada"
+      },
+      "https://openalex.org/F4320337355": {
+        "country_code": "US",
+        "ror": "https://ror.org/043z4tv69",
+        "awards_count": 94796,
+        "works_count": 429169,
+        "name": "National Institute of Allergy and Infectious Diseases"
+      },
+      "https://openalex.org/F4320337357": {
+        "country_code": "US",
+        "ror": "https://ror.org/00adh9b73",
+        "awards_count": 65466,
+        "works_count": 424448,
+        "name": "National Institute of Diabetes and Digestive and Kidney Diseases"
+      },
+      "https://openalex.org/F2461203286": {
+        "country_code": "TW",
+        "ror": "https://ror.org/02kv4zf79",
+        "awards_count": 232892,
+        "works_count": 352074,
+        "name": "National Science and Technology Council"
+      },
+      "https://openalex.org/F4320337359": {
+        "country_code": "US",
+        "ror": "https://ror.org/01s5ya894",
+        "awards_count": 63735,
+        "works_count": 334769,
+        "name": "National Institute of Neurological Disorders and Stroke"
+      },
+      "https://openalex.org/F4320337346": {
+        "country_code": "US",
+        "ror": "https://ror.org/04xeg9z08",
+        "awards_count": 60285,
+        "works_count": 311867,
+        "name": "National Institute of Mental Health"
+      },
+      "https://openalex.org/F4320320997": {
+        "country_code": "BR",
+        "ror": "https://ror.org/02ddkpn78",
+        "awards_count": 169472,
+        "works_count": 300426,
+        "name": "Fundação de Amparo à Pesquisa do Estado de São Paulo"
+      },
+      "https://openalex.org/F4320337337": {
+        "country_code": "US",
+        "ror": "https://ror.org/049v75w11",
+        "awards_count": 50475,
+        "works_count": 286740,
+        "name": "National Institute on Aging"
+      },
+      "https://openalex.org/F4320337611": {
+        "country_code": "US",
+        "ror": "https://ror.org/04byxyr05",
+        "awards_count": 47725,
+        "works_count": 284399,
+        "name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development"
+      },
+      "https://openalex.org/F4320320924": {
+        "country_code": "CH",
+        "ror": "https://ror.org/00yjd3n13",
+        "awards_count": 100358,
+        "works_count": 279598,
+        "name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung"
+      },
+      "https://openalex.org/F4320311904": {
+        "country_code": "GB",
+        "ror": "https://ror.org/029chgv08",
+        "awards_count": 42854,
+        "works_count": 275218,
+        "name": "Wellcome Trust"
+      },
+      "https://openalex.org/F4320334779": {
+        "country_code": "PT",
+        "ror": "https://ror.org/00snfqn58",
+        "awards_count": 123980,
+        "works_count": 269778,
+        "name": "Fundação para a Ciência e a Tecnologia"
+      },
+      "https://openalex.org/F4320321114": {
+        "country_code": "DE",
+        "ror": "https://ror.org/04pz7b180",
+        "awards_count": 221742,
+        "works_count": 262369,
+        "name": "Bundesministerium für Forschung, Technologie und Raumfahrt"
+      },
+      "https://openalex.org/F4320306114": {
+        "country_code": "US",
+        "ror": "https://ror.org/01na82s61",
+        "awards_count": 127719,
+        "works_count": 257574,
+        "name": "U.S. Department of Agriculture"
+      },
+      "https://openalex.org/F4320337375": {
+        "country_code": "US",
+        "ror": "https://ror.org/04pw6fb54",
+        "awards_count": 156961,
+        "works_count": 243280,
+        "name": "National Center for Research Resources"
+      },
+      "https://openalex.org/F4320334506": {
+        "country_code": "CA",
+        "ror": "https://ror.org/01gavpb45",
+        "awards_count": 105438,
+        "works_count": 231557,
+        "name": "Canadian Institutes of Health Research"
+      },
+      "https://openalex.org/F4320334705": {
+        "country_code": "AU",
+        "ror": "https://ror.org/011kf5r70",
+        "awards_count": 34411,
+        "works_count": 166347,
+        "name": "National Health and Medical Research Council"
+      },
+      "https://openalex.org/F4320306078": {
+        "country_code": "US",
+        "ror": "https://ror.org/0447fe631",
+        "awards_count": 122512,
+        "works_count": 144990,
+        "name": "U.S. Department of Defense"
+      },
+      "https://openalex.org/F4320332162": {
+        "country_code": "US",
+        "ror": "https://ror.org/042twtr12",
+        "awards_count": 90906,
+        "works_count": 130036,
+        "name": "Centers for Disease Control and Prevention"
+      },
+      "https://openalex.org/F4320306127": {
+        "country_code": "US",
+        "ror": "https://ror.org/05rsv9s98",
+        "awards_count": 41638,
+        "works_count": 106575,
+        "name": "U.S. Department of Veterans Affairs"
+      },
+      "https://openalex.org/F4320306137": {
+        "country_code": "US",
+        "ror": "https://ror.org/0456r8d26",
+        "awards_count": 46430,
+        "works_count": 69067,
+        "name": "Bill and Melinda Gates Foundation"
+      },
+      "https://openalex.org/F4320332177": {
+        "country_code": "US",
+        "ror": "https://ror.org/03jmfdf59",
+        "awards_count": 26366,
+        "works_count": 42760,
+        "name": "Agency for Healthcare Research and Quality"
+      },
+      "https://openalex.org/F4320321007": {
+        "country_code": "NL",
+        "ror": "https://ror.org/01yaj9a77",
+        "awards_count": 24071,
+        "works_count": 40449,
+        "name": "ZonMw"
+      },
+      "https://openalex.org/F4320321945": {
+        "country_code": "JP",
+        "ror": "https://ror.org/03mwa7s65",
+        "awards_count": 23620,
+        "works_count": 34619,
+        "name": "Ministry of Health, Labour and Welfare"
+      },
+      "https://openalex.org/F4320332175": {
+        "country_code": "US",
+        "ror": "https://ror.org/0121dpf30",
+        "awards_count": 54873,
+        "works_count": 21260,
+        "name": "Health Resources and Services Administration"
+      },
+      "https://openalex.org/F4320306139": {
+        "country_code": "US",
+        "ror": "https://ror.org/02ymmdj85",
+        "awards_count": 33320,
+        "works_count": 16372,
+        "name": "Robert Wood Johnson Foundation"
+      },
+      "https://openalex.org/F4320338273": {
+        "country_code": "US",
+        "ror": "https://ror.org/03g2zjp07",
+        "awards_count": 25004,
+        "works_count": 9218,
+        "name": "Congressionally Directed Medical Research Programs"
+      },
+      "https://openalex.org/F4320332164": {
+        "country_code": "US",
+        "ror": "https://ror.org/03t3qg659",
+        "awards_count": 37452,
+        "works_count": 5734,
+        "name": "Substance Abuse and Mental Health Services Administration"
+      }
+    },
+    "health_all_sample200": {
+      "n": 200,
+      "null_display_name": 0,
+      "null_amount": 39,
+      "null_currency": 10,
+      "null_start_year": 13,
+      "suspicious_award_ids": [
+        {
+          "id": "https://openalex.org/G9001194255",
+          "funder_award_id": "usaspending_subaward/ASST_NON_R01AI182354_075/Z1KXS9WN9EK1",
+          "display_name": "Development of a Universal Vaccine Against Leptospirosis (sub-award to INFINITY BIO, INC.)",
+          "provenance": "usaspending_subaward"
+        },
+        {
+          "id": "https://openalex.org/G5923140392",
+          "funder_award_id": "2023-dr-hubert-van-tol-travel-fellowship-14",
+          "display_name": "2023 Dr. Hubert van Tol Travel Fellowship",
+          "provenance": "brain_canada"
+        },
+        {
+          "id": "https://openalex.org/G9001276634",
+          "funder_award_id": "usaspending_subaward/ASST_NON_UH3AT009844_075/C8H9CNG1VBD9",
+          "display_name": "Primary Palliative Care for Emergency Medicine (sub-award to ICAHN SCHOOL OF MEDICINE AT MOUNT SINAI)",
+          "provenance": "usaspending_subaward"
+        },
+        {
+          "id": "https://openalex.org/G9001254055",
+          "funder_award_id": "usaspending_subaward/ASST_NON_U54HL185005_075/WSJTUAPBJMA4",
+          "display_name": "Rare Bronchiectatic Diseases Consortium (sub-award to THE RESEARCH INSTITUTE OF THE MCGILL UNIVERSITY HEALTH CENTRE)",
+          "provenance": "usaspending_subaward"
+        },
+        {
+          "id": "https://openalex.org/G9001183771",
+          "funder_award_id": "usaspending_subaward/ASST_NON_R01DK100916_075/CGCDJ24JJLZ1",
+          "display_name": "Translation of social media obesity treatment into two college campus communities (sub-award to UNIVERSITY OF MASSACHUSETTS)",
+          "provenance": "usaspending_subaward"
+        },
+        {
+          "id": "https://openalex.org/G9001259544",
+          "funder_award_id": "usaspending_subaward/ASST_NON_R01ES023492_075/LL8GLEVH6MG3",
+          "display_name": "Prenatal and Early Childhood Biomass Smoke Exposure and Child Neurodevelopment (sub-award to UNIVERSITY OF UTAH, THE)",
+          "provenance": "usaspending_subaward"
+        },
+        {
+          "id": "https://openalex.org/G9001260065",
+          "funder_award_id": "usaspending_subaward/ASST_NON_R01DK015070_075/KUKXRCZ6NZC2",
+          "display_name": "Thyroid Physiology Studies of Inherited Disorders (sub-award to SLOAN-KETTERING INSTITUTE FOR CANCER RESEARCH)",
+          "provenance": "usaspending_subaward"
+        },
+        {
+          "id": "https://openalex.org/G9001282918",
+          "funder_award_id": "usaspending_subaward/ASST_NON_R01HD081121_075/GTNBNWXJ12D5",
+          "display_name": "Detecting biochemical changes in the pregnant mouse cervix by Raman spectroscopy (sub-award to VANDERBILT UNIVERSITY, THE)",
+          "provenance": "usaspending_subaward"
+        }
+      ]
+    },
+    "health_crossref_sample200": {
+      "n": 0,
+      "null_display_name": 0,
+      "null_amount": 0,
+      "null_currency": 0,
+      "null_start_year": 0,
+      "suspicious_award_ids": []
+    },
+    "health_epmc_sample200": {
+      "n": 0,
+      "null_display_name": 0,
+      "null_amount": 0,
+      "null_currency": 0,
+      "null_start_year": 0,
+      "suspicious_award_ids": []
+    },
+    "health_nih_sample200": {
+      "n": 200,
+      "null_display_name": 0,
+      "null_amount": 81,
+      "null_currency": 0,
+      "null_start_year": 24,
+      "suspicious_award_ids": []
+    }
+  }
+}

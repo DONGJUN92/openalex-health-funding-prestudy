@@ -1,0 +1,314 @@
+{
+  "health_recipient_country_true_by_provenance": [
+    {
+      "key": "gateway_to_research",
+      "key_display_name": "gateway_to_research",
+      "count": 22850
+    },
+    {
+      "key": "usaspending_cdc",
+      "key_display_name": "usaspending_cdc",
+      "count": 19460
+    },
+    {
+      "key": "snsf",
+      "key_display_name": "snsf",
+      "count": 16262
+    },
+    {
+      "key": "gates_foundation",
+      "key_display_name": "gates_foundation",
+      "count": 14191
+    },
+    {
+      "key": "wellcome_trust",
+      "key_display_name": "wellcome_trust",
+      "count": 13344
+    },
+    {
+      "key": "cordis",
+      "key_display_name": "cordis",
+      "count": 11016
+    },
+    {
+      "key": "usaspending",
+      "key_display_name": "usaspending",
+      "count": 9798
+    },
+    {
+      "key": "innovate_uk",
+      "key_display_name": "innovate_uk",
+      "count": 5149
+    },
+    {
+      "key": "usaspending_usaid",
+      "key_display_name": "usaspending_usaid",
+      "count": 4796
+    },
+    {
+      "key": "usaspending_usda",
+      "key_display_name": "usaspending_usda",
+      "count": 3850
+    },
+    {
+      "key": "erc",
+      "key_display_name": "erc",
+      "count": 3304
+    },
+    {
+      "key": "idrc_iati",
+      "key_display_name": "idrc_iati",
+      "count": 630
+    },
+    {
+      "key": "edctp_grants_portal",
+      "key_display_name": "edctp_grants_portal",
+      "count": 450
+    },
+    {
+      "key": "iati_fcdo",
+      "key_display_name": "iati_fcdo",
+      "count": 84
+    },
+    {
+      "key": "iati_norad",
+      "key_display_name": "iati_norad",
+      "count": 50
+    }
+  ],
+  "topicless_by_provenance": [
+    {
+      "key": "crossref_work_funders",
+      "key_display_name": "crossref_work_funders",
+      "count": 6701084
+    },
+    {
+      "key": "europepmc_work_funders",
+      "key_display_name": "europepmc_work_funders",
+      "count": 880499
+    },
+    {
+      "key": "crossref_work.grants",
+      "key_display_name": "crossref_work.grants",
+      "count": 271875
+    },
+    {
+      "key": "nserc_open_data",
+      "key_display_name": "nserc_open_data",
+      "count": 87894
+    },
+    {
+      "key": "conahcyt_snii_ckan",
+      "key_display_name": "conahcyt_snii_ckan",
+      "count": 84067
+    },
+    {
+      "key": "nsf_award_search",
+      "key_display_name": "nsf_award_search",
+      "count": 48929
+    },
+    {
+      "key": "datacite_work_funders",
+      "key_display_name": "datacite_work_funders",
+      "count": 48564
+    },
+    {
+      "key": "nih_exporter",
+      "key_display_name": "nih_exporter",
+      "count": 47142
+    },
+    {
+      "key": "cpsf",
+      "key_display_name": "cpsf",
+      "count": 46792
+    },
+    {
+      "key": "pubmed_work_funders",
+      "key_display_name": "pubmed_work_funders",
+      "count": 33593
+    },
+    {
+      "key": "capes_dri",
+      "key_display_name": "capes_dri",
+      "count": 32669
+    },
+    {
+      "key": "usaspending_usda",
+      "key_display_name": "usaspending_usda",
+      "count": 24879
+    },
+    {
+      "key": "usaspending",
+      "key_display_name": "usaspending",
+      "count": 24072
+    },
+    {
+      "key": "guggenheim_fellowship",
+      "key_display_name": "guggenheim_fellowship",
+      "count": 19793
+    },
+    {
+      "key": "garfield_weston_foundation",
+      "key_display_name": "garfield_weston_foundation",
+      "count": 14256
+    }
+  ],
+  "topicless_top_funders": [
+    {
+      "key": "https://openalex.org/F4320321001",
+      "key_display_name": "National Natural Science Foundation of China",
+      "count": 950130
+    },
+    {
+      "key": "https://openalex.org/F4320321543",
+      "key_display_name": "China Postdoctoral Science Foundation",
+      "count": 141336
+    },
+    {
+      "key": "https://openalex.org/F4320335787",
+      "key_display_name": "Fundamental Research Funds for the Central Universities",
+      "count": 137779
+    },
+    {
+      "key": "https://openalex.org/F4320335777",
+      "key_display_name": "National Key Research and Development Program of China",
+      "count": 137150
+    },
+    {
+      "key": "https://openalex.org/F4320320879",
+      "key_display_name": "Deutsche Forschungsgemeinschaft",
+      "count": 136444
+    },
+    {
+      "key": "https://openalex.org/F4320334593",
+      "key_display_name": "Natural Sciences and Engineering Research Council of Canada",
+      "count": 118503
+    },
+    {
+      "key": "https://openalex.org/F4320322120",
+      "key_display_name": "National Research Foundation of Korea",
+      "count": 118300
+    },
+    {
+      "key": "https://openalex.org/F4320321739",
+      "key_display_name": "Secretaría de Ciencia, Humanidades, Tecnología e Innovación",
+      "count": 114871
+    },
+    {
+      "key": "https://openalex.org/F4320322025",
+      "key_display_name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+      "count": 111079
+    },
+    {
+      "key": "https://openalex.org/F4320306076",
+      "key_display_name": "National Science Foundation",
+      "count": 90956
+    },
+    {
+      "key": "https://openalex.org/F4320332161",
+      "key_display_name": "National Institutes of Health",
+      "count": 79232
+    },
+    {
+      "key": "https://openalex.org/F4320321091",
+      "key_display_name": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
+      "count": 74413
+    },
+    {
+      "key": "https://openalex.org/F4320320912",
+      "key_display_name": "Ministry of Education, Culture, Sports, Science and Technology",
+      "count": 65470
+    },
+    {
+      "key": "https://openalex.org/F4320320997",
+      "key_display_name": "Fundação de Amparo à Pesquisa do Estado de São Paulo",
+      "count": 65271
+    },
+    {
+      "key": "https://openalex.org/F4320332505",
+      "key_display_name": "U.S. Public Health Service",
+      "count": 65243
+    }
+  ],
+  "topicless_with_funded_outputs": 7369985,
+  "topicless_with_amount": 522027,
+  "major_funders_benchmark": [
+    {
+      "query": "Wellcome Trust",
+      "id": "F4320311904",
+      "name": "Wellcome Trust",
+      "country": "GB",
+      "works_count": 275218,
+      "awards_total": 42854,
+      "health_topic": 14773,
+      "health_amt_gt0": 12998,
+      "no_topic": 16368
+    },
+    {
+      "query": "Bill & Melinda Gates Foundation",
+      "id": "F4320306137",
+      "name": "Bill and Melinda Gates Foundation",
+      "country": "US",
+      "works_count": 69067,
+      "awards_total": 46430,
+      "health_topic": 14870,
+      "health_amt_gt0": 14870,
+      "no_topic": 7178
+    },
+    {
+      "query": "European Commission",
+      "id": "F4320320300",
+      "name": "European Commission",
+      "country": null,
+      "works_count": 1960998,
+      "awards_total": 93966,
+      "health_topic": 9250,
+      "health_amt_gt0": 9216,
+      "no_topic": 37203
+    },
+    {
+      "query": "Medical Research Council",
+      "id": "F4320334626",
+      "name": "Medical Research Council",
+      "country": "GB",
+      "works_count": 373691,
+      "awards_total": 24168,
+      "health_topic": 11951,
+      "health_amt_gt0": 9257,
+      "no_topic": 6955
+    },
+    {
+      "query": "National Research Foundation of Korea",
+      "id": "F4320322120",
+      "name": "National Research Foundation of Korea",
+      "country": "KR",
+      "works_count": 463406,
+      "awards_total": 118300,
+      "health_topic": 0,
+      "health_amt_gt0": 0,
+      "no_topic": 118300
+    },
+    {
+      "query": "Indian Council of Medical Research",
+      "id": "F4320320720",
+      "name": "Indian Council of Medical Research",
+      "country": "IN",
+      "works_count": 47045,
+      "awards_total": 10773,
+      "health_topic": 1256,
+      "health_amt_gt0": 0,
+      "no_topic": 9432
+    },
+    {
+      "query": "World Health Organization",
+      "id": "F4320307856",
+      "name": "World Health Organization",
+      "country": "CH",
+      "works_count": 65293,
+      "awards_total": 2056,
+      "health_topic": 662,
+      "health_amt_gt0": 138,
+      "no_topic": 1295
+    }
+  ]
+}
